@@ -248522,7 +248522,7 @@ date,year,month,day,market,category,price,price_filled,fill_method
 2026-11-28,2026,11,28,Ahmedabad,NECC,610.0,610.0,observed
 2026-11-28,2026,11,28,Ajmer,NECC,585.0,585.0,observed
 2026-11-28,2026,11,28,Asansole,NECC,NA,420.0,previous_price
-2026-11-28,2026,11,28,Barwala,NECC,585.0,585.0,observed
+2026-11-28,2026,11,28,Barwala,NECC,555.0,555.0,observed
 2026-11-28,2026,11,28,Bengaluru (CC),NECC,600.0,600.0,observed
 2026-11-28,2026,11,28,Brahmapur (OD),NECC,610.0,610.0,observed
 2026-11-28,2026,11,28,Burdwan (CC),NECC,NA,420.0,previous_price
@@ -248540,7 +248540,7 @@ date,year,month,day,market,category,price,price_filled,fill_method
 2026-11-28,2026,11,28,Mysuru,NECC,600.0,600.0,observed
 2026-11-28,2026,11,28,Namakkal,NECC,540.0,540.0,observed
 2026-11-28,2026,11,28,Pune,NECC,630.0,630.0,observed
-2026-11-28,2026,11,28,Raipur,NECC,NA,561.0,previous_price
+2026-11-28,2026,11,28,Raipur,NECC,561.0,561.0,observed
 2026-11-28,2026,11,28,Surat,NECC,600.0,600.0,observed
 2026-11-28,2026,11,28,Vijayawada,NECC,570.0,570.0,observed
 2026-11-28,2026,11,28,Vizag,NECC,565.0,565.0,observed
@@ -248557,3 +248557,41 @@ date,year,month,day,market,category,price,price_filled,fill_method
 2026-11-28,2026,11,28,Patna,PREVAILING,635.0,635.0,observed
 2026-11-28,2026,11,28,Ranchi  (CC),PREVAILING,643.0,643.0,observed
 2026-11-28,2026,11,28,Varanasi (CC),PREVAILING,629.0,629.0,observed
+2026-11-29,2026,11,29,Ahmedabad,NECC,610.0,610.0,observed
+2026-11-29,2026,11,29,Ajmer,NECC,570.0,570.0,observed
+2026-11-29,2026,11,29,Asansole,NECC,NA,420.0,previous_price
+2026-11-29,2026,11,29,Barwala,NECC,550.0,550.0,observed
+2026-11-29,2026,11,29,Bengaluru (CC),NECC,600.0,600.0,observed
+2026-11-29,2026,11,29,Brahmapur (OD),NECC,580.0,580.0,observed
+2026-11-29,2026,11,29,Burdwan (CC),NECC,NA,420.0,previous_price
+2026-11-29,2026,11,29,Chennai (CC),NECC,580.0,580.0,observed
+2026-11-29,2026,11,29,Chittoor,NECC,573.0,573.0,observed
+2026-11-29,2026,11,29,Delhi (CC),NECC,605.0,605.0,observed
+2026-11-29,2026,11,29,E.Godavari,NECC,NA,565.0,previous_price
+2026-11-29,2026,11,29,Hospet,NECC,540.0,540.0,observed
+2026-11-29,2026,11,29,Hyderabad,NECC,530.0,530.0,observed
+2026-11-29,2026,11,29,Jabalpur,NECC,570.0,570.0,observed
+2026-11-29,2026,11,29,Kolkata (WB),NECC,630.0,630.0,observed
+2026-11-29,2026,11,29,Ludhiana,NECC,570.0,570.0,observed
+2026-11-29,2026,11,29,Midnapur (KOL),NECC,NA,420.0,previous_price
+2026-11-29,2026,11,29,Mumbai (CC),NECC,610.0,610.0,observed
+2026-11-29,2026,11,29,Mysuru,NECC,600.0,600.0,observed
+2026-11-29,2026,11,29,Namakkal,NECC,NA,540.0,previous_price
+2026-11-29,2026,11,29,Pune,NECC,620.0,620.0,observed
+2026-11-29,2026,11,29,Raipur,NECC,555.0,555.0,observed
+2026-11-29,2026,11,29,Surat,NECC,600.0,600.0,observed
+2026-11-29,2026,11,29,Vijayawada,NECC,570.0,570.0,observed
+2026-11-29,2026,11,29,Vizag,NECC,555.0,555.0,observed
+2026-11-29,2026,11,29,W.Godavari,NECC,NA,565.0,previous_price
+2026-11-29,2026,11,29,Warangal,NECC,532.0,532.0,observed
+2026-11-29,2026,11,29,Allahabad (CC),PREVAILING,643.0,643.0,observed
+2026-11-29,2026,11,29,Bhopal,PREVAILING,600.0,600.0,observed
+2026-11-29,2026,11,29,Indore (CC),PREVAILING,560.0,560.0,observed
+2026-11-29,2026,11,29,Jabalpur,PREVAILING,NA,535.0,previous_price
+2026-11-29,2026,11,29,Kanpur (CC),PREVAILING,652.0,652.0,observed
+2026-11-29,2026,11,29,Luknow (CC),PREVAILING,643.0,643.0,observed
+2026-11-29,2026,11,29,Muzaffurpur (CC),PREVAILING,610.0,610.0,observed
+2026-11-29,2026,11,29,Nagpur,PREVAILING,NA,610.0,previous_price
+2026-11-29,2026,11,29,Patna,PREVAILING,610.0,610.0,observed
+2026-11-29,2026,11,29,Ranchi  (CC),PREVAILING,635.0,635.0,observed
+2026-11-29,2026,11,29,Varanasi (CC),PREVAILING,624.0,624.0,observed
