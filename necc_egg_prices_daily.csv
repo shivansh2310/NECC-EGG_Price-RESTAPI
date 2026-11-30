@@ -248567,7 +248567,7 @@ date,year,month,day,market,category,price,price_filled,fill_method
 2026-11-29,2026,11,29,Chennai (CC),NECC,580.0,580.0,observed
 2026-11-29,2026,11,29,Chittoor,NECC,573.0,573.0,observed
 2026-11-29,2026,11,29,Delhi (CC),NECC,605.0,605.0,observed
-2026-11-29,2026,11,29,E.Godavari,NECC,NA,565.0,previous_price
+2026-11-29,2026,11,29,E.Godavari,NECC,553.0,553.0,observed
 2026-11-29,2026,11,29,Hospet,NECC,540.0,540.0,observed
 2026-11-29,2026,11,29,Hyderabad,NECC,530.0,530.0,observed
 2026-11-29,2026,11,29,Jabalpur,NECC,570.0,570.0,observed
@@ -248576,13 +248576,13 @@ date,year,month,day,market,category,price,price_filled,fill_method
 2026-11-29,2026,11,29,Midnapur (KOL),NECC,NA,420.0,previous_price
 2026-11-29,2026,11,29,Mumbai (CC),NECC,610.0,610.0,observed
 2026-11-29,2026,11,29,Mysuru,NECC,600.0,600.0,observed
-2026-11-29,2026,11,29,Namakkal,NECC,NA,540.0,previous_price
+2026-11-29,2026,11,29,Namakkal,NECC,540.0,540.0,observed
 2026-11-29,2026,11,29,Pune,NECC,620.0,620.0,observed
 2026-11-29,2026,11,29,Raipur,NECC,555.0,555.0,observed
 2026-11-29,2026,11,29,Surat,NECC,600.0,600.0,observed
 2026-11-29,2026,11,29,Vijayawada,NECC,570.0,570.0,observed
 2026-11-29,2026,11,29,Vizag,NECC,555.0,555.0,observed
-2026-11-29,2026,11,29,W.Godavari,NECC,NA,565.0,previous_price
+2026-11-29,2026,11,29,W.Godavari,NECC,553.0,553.0,observed
 2026-11-29,2026,11,29,Warangal,NECC,532.0,532.0,observed
 2026-11-29,2026,11,29,Allahabad (CC),PREVAILING,643.0,643.0,observed
 2026-11-29,2026,11,29,Bhopal,PREVAILING,600.0,600.0,observed
@@ -248591,7 +248591,45 @@ date,year,month,day,market,category,price,price_filled,fill_method
 2026-11-29,2026,11,29,Kanpur (CC),PREVAILING,652.0,652.0,observed
 2026-11-29,2026,11,29,Luknow (CC),PREVAILING,643.0,643.0,observed
 2026-11-29,2026,11,29,Muzaffurpur (CC),PREVAILING,610.0,610.0,observed
-2026-11-29,2026,11,29,Nagpur,PREVAILING,NA,610.0,previous_price
+2026-11-29,2026,11,29,Nagpur,PREVAILING,590.0,590.0,observed
 2026-11-29,2026,11,29,Patna,PREVAILING,610.0,610.0,observed
 2026-11-29,2026,11,29,Ranchi  (CC),PREVAILING,635.0,635.0,observed
 2026-11-29,2026,11,29,Varanasi (CC),PREVAILING,624.0,624.0,observed
+2026-11-30,2026,11,30,Ahmedabad,NECC,570.0,570.0,observed
+2026-11-30,2026,11,30,Ajmer,NECC,550.0,550.0,observed
+2026-11-30,2026,11,30,Asansole,NECC,NA,420.0,previous_price
+2026-11-30,2026,11,30,Barwala,NECC,550.0,550.0,observed
+2026-11-30,2026,11,30,Bengaluru (CC),NECC,600.0,600.0,observed
+2026-11-30,2026,11,30,Brahmapur (OD),NECC,570.0,570.0,observed
+2026-11-30,2026,11,30,Burdwan (CC),NECC,NA,420.0,previous_price
+2026-11-30,2026,11,30,Chennai (CC),NECC,580.0,580.0,observed
+2026-11-30,2026,11,30,Chittoor,NECC,573.0,573.0,observed
+2026-11-30,2026,11,30,Delhi (CC),NECC,595.0,595.0,observed
+2026-11-30,2026,11,30,E.Godavari,NECC,553.0,553.0,observed
+2026-11-30,2026,11,30,Hospet,NECC,540.0,540.0,observed
+2026-11-30,2026,11,30,Hyderabad,NECC,530.0,530.0,observed
+2026-11-30,2026,11,30,Jabalpur,NECC,570.0,570.0,observed
+2026-11-30,2026,11,30,Kolkata (WB),NECC,615.0,615.0,observed
+2026-11-30,2026,11,30,Ludhiana,NECC,555.0,555.0,observed
+2026-11-30,2026,11,30,Midnapur (KOL),NECC,NA,420.0,previous_price
+2026-11-30,2026,11,30,Mumbai (CC),NECC,610.0,610.0,observed
+2026-11-30,2026,11,30,Mysuru,NECC,600.0,600.0,observed
+2026-11-30,2026,11,30,Namakkal,NECC,540.0,540.0,observed
+2026-11-30,2026,11,30,Pune,NECC,610.0,610.0,observed
+2026-11-30,2026,11,30,Raipur,NECC,555.0,555.0,observed
+2026-11-30,2026,11,30,Surat,NECC,600.0,600.0,observed
+2026-11-30,2026,11,30,Vijayawada,NECC,570.0,570.0,observed
+2026-11-30,2026,11,30,Vizag,NECC,555.0,555.0,observed
+2026-11-30,2026,11,30,W.Godavari,NECC,553.0,553.0,observed
+2026-11-30,2026,11,30,Warangal,NECC,532.0,532.0,observed
+2026-11-30,2026,11,30,Allahabad (CC),PREVAILING,619.0,619.0,observed
+2026-11-30,2026,11,30,Bhopal,PREVAILING,600.0,600.0,observed
+2026-11-30,2026,11,30,Indore (CC),PREVAILING,550.0,550.0,observed
+2026-11-30,2026,11,30,Jabalpur,PREVAILING,NA,535.0,previous_price
+2026-11-30,2026,11,30,Kanpur (CC),PREVAILING,638.0,638.0,observed
+2026-11-30,2026,11,30,Luknow (CC),PREVAILING,643.0,643.0,observed
+2026-11-30,2026,11,30,Muzaffurpur (CC),PREVAILING,610.0,610.0,observed
+2026-11-30,2026,11,30,Nagpur,PREVAILING,590.0,590.0,observed
+2026-11-30,2026,11,30,Patna,PREVAILING,610.0,610.0,observed
+2026-11-30,2026,11,30,Ranchi  (CC),PREVAILING,620.0,620.0,observed
+2026-11-30,2026,11,30,Varanasi (CC),PREVAILING,610.0,610.0,observed
