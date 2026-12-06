@@ -248823,3 +248823,41 @@ date,year,month,day,market,category,price,price_filled,fill_method
 2026-12-05,2026,12,5,Patna,PREVAILING,655.0,655.0,observed
 2026-12-05,2026,12,5,Ranchi  (CC),PREVAILING,652.0,652.0,observed
 2026-12-05,2026,12,5,Varanasi (CC),PREVAILING,652.0,652.0,observed
+2026-12-06,2026,12,6,Ahmedabad,NECC,610.0,610.0,observed
+2026-12-06,2026,12,6,Ajmer,NECC,NA,605.0,previous_price
+2026-12-06,2026,12,6,Asansole,NECC,NA,420.0,previous_price
+2026-12-06,2026,12,6,Barwala,NECC,593.0,593.0,observed
+2026-12-06,2026,12,6,Bengaluru (CC),NECC,620.0,620.0,observed
+2026-12-06,2026,12,6,Brahmapur (OD),NECC,625.0,625.0,observed
+2026-12-06,2026,12,6,Burdwan (CC),NECC,NA,420.0,previous_price
+2026-12-06,2026,12,6,Chennai (CC),NECC,610.0,610.0,observed
+2026-12-06,2026,12,6,Chittoor,NECC,603.0,603.0,observed
+2026-12-06,2026,12,6,Delhi (CC),NECC,635.0,635.0,observed
+2026-12-06,2026,12,6,E.Godavari,NECC,595.0,595.0,observed
+2026-12-06,2026,12,6,Hospet,NECC,560.0,560.0,observed
+2026-12-06,2026,12,6,Hyderabad,NECC,580.0,580.0,observed
+2026-12-06,2026,12,6,Jabalpur,NECC,620.0,620.0,observed
+2026-12-06,2026,12,6,Kolkata (WB),NECC,670.0,670.0,observed
+2026-12-06,2026,12,6,Ludhiana,NECC,600.0,600.0,observed
+2026-12-06,2026,12,6,Midnapur (KOL),NECC,NA,420.0,previous_price
+2026-12-06,2026,12,6,Mumbai (CC),NECC,NA,645.0,previous_price
+2026-12-06,2026,12,6,Mysuru,NECC,620.0,620.0,observed
+2026-12-06,2026,12,6,Namakkal,NECC,555.0,555.0,observed
+2026-12-06,2026,12,6,Pune,NECC,650.0,650.0,observed
+2026-12-06,2026,12,6,Raipur,NECC,601.0,601.0,observed
+2026-12-06,2026,12,6,Surat,NECC,630.0,630.0,observed
+2026-12-06,2026,12,6,Vijayawada,NECC,630.0,630.0,observed
+2026-12-06,2026,12,6,Vizag,NECC,605.0,605.0,observed
+2026-12-06,2026,12,6,W.Godavari,NECC,595.0,595.0,observed
+2026-12-06,2026,12,6,Warangal,NECC,582.0,582.0,observed
+2026-12-06,2026,12,6,Allahabad (CC),PREVAILING,681.0,681.0,observed
+2026-12-06,2026,12,6,Bhopal,PREVAILING,640.0,640.0,observed
+2026-12-06,2026,12,6,Indore (CC),PREVAILING,NA,610.0,previous_price
+2026-12-06,2026,12,6,Jabalpur,PREVAILING,NA,535.0,previous_price
+2026-12-06,2026,12,6,Kanpur (CC),PREVAILING,671.0,671.0,observed
+2026-12-06,2026,12,6,Luknow (CC),PREVAILING,667.0,667.0,observed
+2026-12-06,2026,12,6,Muzaffurpur (CC),PREVAILING,655.0,655.0,observed
+2026-12-06,2026,12,6,Nagpur,PREVAILING,640.0,640.0,observed
+2026-12-06,2026,12,6,Patna,PREVAILING,655.0,655.0,observed
+2026-12-06,2026,12,6,Ranchi  (CC),PREVAILING,652.0,652.0,observed
+2026-12-06,2026,12,6,Varanasi (CC),PREVAILING,652.0,652.0,observed
