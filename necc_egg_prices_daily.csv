@@ -53199,1146 +53199,1146 @@ date,year,month,day,market,category,price,price_filled,fill_method
 2012-10-31,2012,10,31,Patna,PREVAILING,NA,486.0,next_price
 2012-10-31,2012,10,31,Ranchi  (CC),PREVAILING,NA,500.0,next_price
 2012-10-31,2012,10,31,Varanasi (CC),PREVAILING,338.0,338.0,observed
-2012-11-01,2012,11,1,Ahmedabad,NECC,318.0,318.0,observed
-2012-11-01,2012,11,1,Ajmer,NECC,302.0,302.0,observed
+2012-11-01,2012,11,1,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-01,2012,11,1,Ajmer,NECC,NA,308.0,previous_price
 2012-11-01,2012,11,1,Asansole,NECC,NA,500.0,next_price
-2012-11-01,2012,11,1,Barwala,NECC,306.0,306.0,observed
-2012-11-01,2012,11,1,Bengaluru (CC),NECC,312.0,312.0,observed
+2012-11-01,2012,11,1,Barwala,NECC,NA,312.0,previous_price
+2012-11-01,2012,11,1,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-01,2012,11,1,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-01,2012,11,1,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-01,2012,11,1,Chennai (CC),NECC,320.0,320.0,observed
-2012-11-01,2012,11,1,Chittoor,NECC,313.0,313.0,observed
-2012-11-01,2012,11,1,Delhi (CC),NECC,331.0,331.0,observed
-2012-11-01,2012,11,1,E.Godavari,NECC,288.0,288.0,observed
+2012-11-01,2012,11,1,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-01,2012,11,1,Chittoor,NECC,NA,313.0,previous_price
+2012-11-01,2012,11,1,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-01,2012,11,1,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-01,2012,11,1,Hospet,NECC,NA,330.0,previous_price
-2012-11-01,2012,11,1,Hyderabad,NECC,292.0,292.0,observed
+2012-11-01,2012,11,1,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-01,2012,11,1,Jabalpur,NECC,NA,550.0,next_price
-2012-11-01,2012,11,1,Kolkata (WB),NECC,340.0,340.0,observed
-2012-11-01,2012,11,1,Ludhiana,NECC,314.0,314.0,observed
+2012-11-01,2012,11,1,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-01,2012,11,1,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-01,2012,11,1,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-01,2012,11,1,Mumbai (CC),NECC,322.0,322.0,observed
-2012-11-01,2012,11,1,Mysuru,NECC,312.0,312.0,observed
-2012-11-01,2012,11,1,Namakkal,NECC,315.0,315.0,observed
-2012-11-01,2012,11,1,Pune,NECC,322.0,322.0,observed
-2012-11-01,2012,11,1,Raipur,NECC,310.0,310.0,observed
+2012-11-01,2012,11,1,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-01,2012,11,1,Mysuru,NECC,NA,312.0,previous_price
+2012-11-01,2012,11,1,Namakkal,NECC,NA,315.0,previous_price
+2012-11-01,2012,11,1,Pune,NECC,NA,322.0,previous_price
+2012-11-01,2012,11,1,Raipur,NECC,NA,310.0,previous_price
 2012-11-01,2012,11,1,Surat,NECC,NA,445.0,next_price
-2012-11-01,2012,11,1,Vijayawada,NECC,288.0,288.0,observed
-2012-11-01,2012,11,1,Vizag,NECC,294.0,294.0,observed
-2012-11-01,2012,11,1,W.Godavari,NECC,288.0,288.0,observed
-2012-11-01,2012,11,1,Warangal,NECC,296.0,296.0,observed
-2012-11-01,2012,11,1,Allahabad (CC),PREVAILING,319.0,319.0,observed
-2012-11-01,2012,11,1,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-01,2012,11,1,Indore (CC),PREVAILING,315.0,315.0,observed
-2012-11-01,2012,11,1,Jabalpur,PREVAILING,313.0,313.0,observed
-2012-11-01,2012,11,1,Kanpur (CC),PREVAILING,333.0,333.0,observed
-2012-11-01,2012,11,1,Luknow (CC),PREVAILING,350.0,350.0,observed
+2012-11-01,2012,11,1,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-01,2012,11,1,Vizag,NECC,NA,294.0,previous_price
+2012-11-01,2012,11,1,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-01,2012,11,1,Warangal,NECC,NA,296.0,previous_price
+2012-11-01,2012,11,1,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-01,2012,11,1,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-01,2012,11,1,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-01,2012,11,1,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-01,2012,11,1,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-01,2012,11,1,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-01,2012,11,1,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-01,2012,11,1,Nagpur,PREVAILING,297.0,297.0,observed
+2012-11-01,2012,11,1,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-01,2012,11,1,Patna,PREVAILING,NA,486.0,next_price
 2012-11-01,2012,11,1,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-01,2012,11,1,Varanasi (CC),PREVAILING,333.0,333.0,observed
-2012-11-02,2012,11,2,Ahmedabad,NECC,318.0,318.0,observed
-2012-11-02,2012,11,2,Ajmer,NECC,297.0,297.0,observed
+2012-11-01,2012,11,1,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-02,2012,11,2,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-02,2012,11,2,Ajmer,NECC,NA,308.0,previous_price
 2012-11-02,2012,11,2,Asansole,NECC,NA,500.0,next_price
-2012-11-02,2012,11,2,Barwala,NECC,295.0,295.0,observed
-2012-11-02,2012,11,2,Bengaluru (CC),NECC,312.0,312.0,observed
+2012-11-02,2012,11,2,Barwala,NECC,NA,312.0,previous_price
+2012-11-02,2012,11,2,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-02,2012,11,2,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-02,2012,11,2,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-02,2012,11,2,Chennai (CC),NECC,320.0,320.0,observed
-2012-11-02,2012,11,2,Chittoor,NECC,313.0,313.0,observed
-2012-11-02,2012,11,2,Delhi (CC),NECC,331.0,331.0,observed
-2012-11-02,2012,11,2,E.Godavari,NECC,288.0,288.0,observed
+2012-11-02,2012,11,2,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-02,2012,11,2,Chittoor,NECC,NA,313.0,previous_price
+2012-11-02,2012,11,2,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-02,2012,11,2,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-02,2012,11,2,Hospet,NECC,NA,330.0,previous_price
-2012-11-02,2012,11,2,Hyderabad,NECC,292.0,292.0,observed
+2012-11-02,2012,11,2,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-02,2012,11,2,Jabalpur,NECC,NA,550.0,next_price
-2012-11-02,2012,11,2,Kolkata (WB),NECC,325.0,325.0,observed
-2012-11-02,2012,11,2,Ludhiana,NECC,304.0,304.0,observed
+2012-11-02,2012,11,2,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-02,2012,11,2,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-02,2012,11,2,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-02,2012,11,2,Mumbai (CC),NECC,322.0,322.0,observed
-2012-11-02,2012,11,2,Mysuru,NECC,312.0,312.0,observed
-2012-11-02,2012,11,2,Namakkal,NECC,315.0,315.0,observed
-2012-11-02,2012,11,2,Pune,NECC,322.0,322.0,observed
-2012-11-02,2012,11,2,Raipur,NECC,310.0,310.0,observed
+2012-11-02,2012,11,2,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-02,2012,11,2,Mysuru,NECC,NA,312.0,previous_price
+2012-11-02,2012,11,2,Namakkal,NECC,NA,315.0,previous_price
+2012-11-02,2012,11,2,Pune,NECC,NA,322.0,previous_price
+2012-11-02,2012,11,2,Raipur,NECC,NA,310.0,previous_price
 2012-11-02,2012,11,2,Surat,NECC,NA,445.0,next_price
-2012-11-02,2012,11,2,Vijayawada,NECC,288.0,288.0,observed
-2012-11-02,2012,11,2,Vizag,NECC,294.0,294.0,observed
-2012-11-02,2012,11,2,W.Godavari,NECC,288.0,288.0,observed
-2012-11-02,2012,11,2,Warangal,NECC,296.0,296.0,observed
-2012-11-02,2012,11,2,Allahabad (CC),PREVAILING,316.0,316.0,observed
-2012-11-02,2012,11,2,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-02,2012,11,2,Indore (CC),PREVAILING,310.0,310.0,observed
-2012-11-02,2012,11,2,Jabalpur,PREVAILING,313.0,313.0,observed
-2012-11-02,2012,11,2,Kanpur (CC),PREVAILING,333.0,333.0,observed
-2012-11-02,2012,11,2,Luknow (CC),PREVAILING,350.0,350.0,observed
+2012-11-02,2012,11,2,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-02,2012,11,2,Vizag,NECC,NA,294.0,previous_price
+2012-11-02,2012,11,2,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-02,2012,11,2,Warangal,NECC,NA,296.0,previous_price
+2012-11-02,2012,11,2,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-02,2012,11,2,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-02,2012,11,2,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-02,2012,11,2,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-02,2012,11,2,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-02,2012,11,2,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-02,2012,11,2,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-02,2012,11,2,Nagpur,PREVAILING,295.0,295.0,observed
+2012-11-02,2012,11,2,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-02,2012,11,2,Patna,PREVAILING,NA,486.0,next_price
 2012-11-02,2012,11,2,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-02,2012,11,2,Varanasi (CC),PREVAILING,328.0,328.0,observed
-2012-11-03,2012,11,3,Ahmedabad,NECC,318.0,318.0,observed
-2012-11-03,2012,11,3,Ajmer,NECC,285.0,285.0,observed
+2012-11-02,2012,11,2,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-03,2012,11,3,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-03,2012,11,3,Ajmer,NECC,NA,308.0,previous_price
 2012-11-03,2012,11,3,Asansole,NECC,NA,500.0,next_price
-2012-11-03,2012,11,3,Barwala,NECC,290.0,290.0,observed
-2012-11-03,2012,11,3,Bengaluru (CC),NECC,312.0,312.0,observed
+2012-11-03,2012,11,3,Barwala,NECC,NA,312.0,previous_price
+2012-11-03,2012,11,3,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-03,2012,11,3,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-03,2012,11,3,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-03,2012,11,3,Chennai (CC),NECC,320.0,320.0,observed
-2012-11-03,2012,11,3,Chittoor,NECC,313.0,313.0,observed
-2012-11-03,2012,11,3,Delhi (CC),NECC,320.0,320.0,observed
-2012-11-03,2012,11,3,E.Godavari,NECC,288.0,288.0,observed
+2012-11-03,2012,11,3,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-03,2012,11,3,Chittoor,NECC,NA,313.0,previous_price
+2012-11-03,2012,11,3,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-03,2012,11,3,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-03,2012,11,3,Hospet,NECC,NA,330.0,previous_price
-2012-11-03,2012,11,3,Hyderabad,NECC,292.0,292.0,observed
+2012-11-03,2012,11,3,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-03,2012,11,3,Jabalpur,NECC,NA,550.0,next_price
-2012-11-03,2012,11,3,Kolkata (WB),NECC,320.0,320.0,observed
-2012-11-03,2012,11,3,Ludhiana,NECC,313.0,313.0,observed
+2012-11-03,2012,11,3,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-03,2012,11,3,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-03,2012,11,3,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-03,2012,11,3,Mumbai (CC),NECC,322.0,322.0,observed
-2012-11-03,2012,11,3,Mysuru,NECC,300.0,300.0,observed
-2012-11-03,2012,11,3,Namakkal,NECC,300.0,300.0,observed
-2012-11-03,2012,11,3,Pune,NECC,322.0,322.0,observed
-2012-11-03,2012,11,3,Raipur,NECC,310.0,310.0,observed
+2012-11-03,2012,11,3,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-03,2012,11,3,Mysuru,NECC,NA,312.0,previous_price
+2012-11-03,2012,11,3,Namakkal,NECC,NA,315.0,previous_price
+2012-11-03,2012,11,3,Pune,NECC,NA,322.0,previous_price
+2012-11-03,2012,11,3,Raipur,NECC,NA,310.0,previous_price
 2012-11-03,2012,11,3,Surat,NECC,NA,445.0,next_price
-2012-11-03,2012,11,3,Vijayawada,NECC,288.0,288.0,observed
-2012-11-03,2012,11,3,Vizag,NECC,294.0,294.0,observed
-2012-11-03,2012,11,3,W.Godavari,NECC,288.0,288.0,observed
-2012-11-03,2012,11,3,Warangal,NECC,296.0,296.0,observed
-2012-11-03,2012,11,3,Allahabad (CC),PREVAILING,311.0,311.0,observed
-2012-11-03,2012,11,3,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-03,2012,11,3,Indore (CC),PREVAILING,300.0,300.0,observed
-2012-11-03,2012,11,3,Jabalpur,PREVAILING,308.0,308.0,observed
-2012-11-03,2012,11,3,Kanpur (CC),PREVAILING,333.0,333.0,observed
-2012-11-03,2012,11,3,Luknow (CC),PREVAILING,350.0,350.0,observed
+2012-11-03,2012,11,3,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-03,2012,11,3,Vizag,NECC,NA,294.0,previous_price
+2012-11-03,2012,11,3,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-03,2012,11,3,Warangal,NECC,NA,296.0,previous_price
+2012-11-03,2012,11,3,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-03,2012,11,3,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-03,2012,11,3,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-03,2012,11,3,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-03,2012,11,3,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-03,2012,11,3,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-03,2012,11,3,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-03,2012,11,3,Nagpur,PREVAILING,290.0,290.0,observed
+2012-11-03,2012,11,3,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-03,2012,11,3,Patna,PREVAILING,NA,486.0,next_price
 2012-11-03,2012,11,3,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-03,2012,11,3,Varanasi (CC),PREVAILING,319.0,319.0,observed
-2012-11-04,2012,11,4,Ahmedabad,NECC,318.0,318.0,observed
-2012-11-04,2012,11,4,Ajmer,NECC,275.0,275.0,observed
+2012-11-03,2012,11,3,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-04,2012,11,4,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-04,2012,11,4,Ajmer,NECC,NA,308.0,previous_price
 2012-11-04,2012,11,4,Asansole,NECC,NA,500.0,next_price
-2012-11-04,2012,11,4,Barwala,NECC,265.0,265.0,observed
-2012-11-04,2012,11,4,Bengaluru (CC),NECC,300.0,300.0,observed
+2012-11-04,2012,11,4,Barwala,NECC,NA,312.0,previous_price
+2012-11-04,2012,11,4,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-04,2012,11,4,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-04,2012,11,4,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-04,2012,11,4,Chennai (CC),NECC,305.0,305.0,observed
-2012-11-04,2012,11,4,Chittoor,NECC,298.0,298.0,observed
-2012-11-04,2012,11,4,Delhi (CC),NECC,310.0,310.0,observed
-2012-11-04,2012,11,4,E.Godavari,NECC,288.0,288.0,observed
+2012-11-04,2012,11,4,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-04,2012,11,4,Chittoor,NECC,NA,313.0,previous_price
+2012-11-04,2012,11,4,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-04,2012,11,4,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-04,2012,11,4,Hospet,NECC,NA,330.0,previous_price
-2012-11-04,2012,11,4,Hyderabad,NECC,292.0,292.0,observed
+2012-11-04,2012,11,4,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-04,2012,11,4,Jabalpur,NECC,NA,550.0,next_price
-2012-11-04,2012,11,4,Kolkata (WB),NECC,320.0,320.0,observed
-2012-11-04,2012,11,4,Ludhiana,NECC,287.0,287.0,observed
+2012-11-04,2012,11,4,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-04,2012,11,4,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-04,2012,11,4,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-04,2012,11,4,Mumbai (CC),NECC,322.0,322.0,observed
-2012-11-04,2012,11,4,Mysuru,NECC,300.0,300.0,observed
-2012-11-04,2012,11,4,Namakkal,NECC,300.0,300.0,observed
-2012-11-04,2012,11,4,Pune,NECC,310.0,310.0,observed
-2012-11-04,2012,11,4,Raipur,NECC,295.0,295.0,observed
+2012-11-04,2012,11,4,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-04,2012,11,4,Mysuru,NECC,NA,312.0,previous_price
+2012-11-04,2012,11,4,Namakkal,NECC,NA,315.0,previous_price
+2012-11-04,2012,11,4,Pune,NECC,NA,322.0,previous_price
+2012-11-04,2012,11,4,Raipur,NECC,NA,310.0,previous_price
 2012-11-04,2012,11,4,Surat,NECC,NA,445.0,next_price
-2012-11-04,2012,11,4,Vijayawada,NECC,288.0,288.0,observed
-2012-11-04,2012,11,4,Vizag,NECC,280.0,280.0,observed
-2012-11-04,2012,11,4,W.Godavari,NECC,288.0,288.0,observed
-2012-11-04,2012,11,4,Warangal,NECC,296.0,296.0,observed
-2012-11-04,2012,11,4,Allahabad (CC),PREVAILING,309.0,309.0,observed
-2012-11-04,2012,11,4,Bhopal,PREVAILING,315.0,315.0,observed
-2012-11-04,2012,11,4,Indore (CC),PREVAILING,300.0,300.0,observed
-2012-11-04,2012,11,4,Jabalpur,PREVAILING,300.0,300.0,observed
-2012-11-04,2012,11,4,Kanpur (CC),PREVAILING,314.0,314.0,observed
-2012-11-04,2012,11,4,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-04,2012,11,4,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-04,2012,11,4,Vizag,NECC,NA,294.0,previous_price
+2012-11-04,2012,11,4,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-04,2012,11,4,Warangal,NECC,NA,296.0,previous_price
+2012-11-04,2012,11,4,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-04,2012,11,4,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-04,2012,11,4,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-04,2012,11,4,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-04,2012,11,4,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-04,2012,11,4,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-04,2012,11,4,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-04,2012,11,4,Nagpur,PREVAILING,265.0,265.0,observed
+2012-11-04,2012,11,4,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-04,2012,11,4,Patna,PREVAILING,NA,486.0,next_price
 2012-11-04,2012,11,4,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-04,2012,11,4,Varanasi (CC),PREVAILING,305.0,305.0,observed
-2012-11-05,2012,11,5,Ahmedabad,NECC,318.0,318.0,observed
-2012-11-05,2012,11,5,Ajmer,NECC,303.0,303.0,observed
+2012-11-04,2012,11,4,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-05,2012,11,5,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-05,2012,11,5,Ajmer,NECC,NA,308.0,previous_price
 2012-11-05,2012,11,5,Asansole,NECC,NA,500.0,next_price
-2012-11-05,2012,11,5,Barwala,NECC,286.0,286.0,observed
-2012-11-05,2012,11,5,Bengaluru (CC),NECC,300.0,300.0,observed
+2012-11-05,2012,11,5,Barwala,NECC,NA,312.0,previous_price
+2012-11-05,2012,11,5,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-05,2012,11,5,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-05,2012,11,5,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-05,2012,11,5,Chennai (CC),NECC,305.0,305.0,observed
-2012-11-05,2012,11,5,Chittoor,NECC,298.0,298.0,observed
-2012-11-05,2012,11,5,Delhi (CC),NECC,310.0,310.0,observed
-2012-11-05,2012,11,5,E.Godavari,NECC,288.0,288.0,observed
+2012-11-05,2012,11,5,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-05,2012,11,5,Chittoor,NECC,NA,313.0,previous_price
+2012-11-05,2012,11,5,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-05,2012,11,5,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-05,2012,11,5,Hospet,NECC,NA,330.0,previous_price
-2012-11-05,2012,11,5,Hyderabad,NECC,292.0,292.0,observed
+2012-11-05,2012,11,5,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-05,2012,11,5,Jabalpur,NECC,NA,550.0,next_price
-2012-11-05,2012,11,5,Kolkata (WB),NECC,320.0,320.0,observed
-2012-11-05,2012,11,5,Ludhiana,NECC,287.0,287.0,observed
+2012-11-05,2012,11,5,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-05,2012,11,5,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-05,2012,11,5,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-05,2012,11,5,Mumbai (CC),NECC,322.0,322.0,observed
-2012-11-05,2012,11,5,Mysuru,NECC,280.0,280.0,observed
-2012-11-05,2012,11,5,Namakkal,NECC,300.0,300.0,observed
-2012-11-05,2012,11,5,Pune,NECC,310.0,310.0,observed
-2012-11-05,2012,11,5,Raipur,NECC,295.0,295.0,observed
+2012-11-05,2012,11,5,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-05,2012,11,5,Mysuru,NECC,NA,312.0,previous_price
+2012-11-05,2012,11,5,Namakkal,NECC,NA,315.0,previous_price
+2012-11-05,2012,11,5,Pune,NECC,NA,322.0,previous_price
+2012-11-05,2012,11,5,Raipur,NECC,NA,310.0,previous_price
 2012-11-05,2012,11,5,Surat,NECC,NA,445.0,next_price
-2012-11-05,2012,11,5,Vijayawada,NECC,288.0,288.0,observed
-2012-11-05,2012,11,5,Vizag,NECC,280.0,280.0,observed
-2012-11-05,2012,11,5,W.Godavari,NECC,288.0,288.0,observed
-2012-11-05,2012,11,5,Warangal,NECC,296.0,296.0,observed
-2012-11-05,2012,11,5,Allahabad (CC),PREVAILING,309.0,309.0,observed
-2012-11-05,2012,11,5,Bhopal,PREVAILING,310.0,310.0,observed
-2012-11-05,2012,11,5,Indore (CC),PREVAILING,300.0,300.0,observed
-2012-11-05,2012,11,5,Jabalpur,PREVAILING,295.0,295.0,observed
-2012-11-05,2012,11,5,Kanpur (CC),PREVAILING,314.0,314.0,observed
-2012-11-05,2012,11,5,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-05,2012,11,5,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-05,2012,11,5,Vizag,NECC,NA,294.0,previous_price
+2012-11-05,2012,11,5,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-05,2012,11,5,Warangal,NECC,NA,296.0,previous_price
+2012-11-05,2012,11,5,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-05,2012,11,5,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-05,2012,11,5,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-05,2012,11,5,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-05,2012,11,5,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-05,2012,11,5,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-05,2012,11,5,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-05,2012,11,5,Nagpur,PREVAILING,262.0,262.0,observed
+2012-11-05,2012,11,5,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-05,2012,11,5,Patna,PREVAILING,NA,486.0,next_price
 2012-11-05,2012,11,5,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-05,2012,11,5,Varanasi (CC),PREVAILING,309.0,309.0,observed
-2012-11-06,2012,11,6,Ahmedabad,NECC,318.0,318.0,observed
-2012-11-06,2012,11,6,Ajmer,NECC,310.0,310.0,observed
+2012-11-05,2012,11,5,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-06,2012,11,6,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-06,2012,11,6,Ajmer,NECC,NA,308.0,previous_price
 2012-11-06,2012,11,6,Asansole,NECC,NA,500.0,next_price
-2012-11-06,2012,11,6,Barwala,NECC,307.0,307.0,observed
-2012-11-06,2012,11,6,Bengaluru (CC),NECC,280.0,280.0,observed
+2012-11-06,2012,11,6,Barwala,NECC,NA,312.0,previous_price
+2012-11-06,2012,11,6,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-06,2012,11,6,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-06,2012,11,6,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-06,2012,11,6,Chennai (CC),NECC,305.0,305.0,observed
-2012-11-06,2012,11,6,Chittoor,NECC,298.0,298.0,observed
-2012-11-06,2012,11,6,Delhi (CC),NECC,318.0,318.0,observed
-2012-11-06,2012,11,6,E.Godavari,NECC,288.0,288.0,observed
+2012-11-06,2012,11,6,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-06,2012,11,6,Chittoor,NECC,NA,313.0,previous_price
+2012-11-06,2012,11,6,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-06,2012,11,6,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-06,2012,11,6,Hospet,NECC,NA,330.0,previous_price
-2012-11-06,2012,11,6,Hyderabad,NECC,292.0,292.0,observed
+2012-11-06,2012,11,6,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-06,2012,11,6,Jabalpur,NECC,NA,550.0,next_price
-2012-11-06,2012,11,6,Kolkata (WB),NECC,330.0,330.0,observed
-2012-11-06,2012,11,6,Ludhiana,NECC,301.0,301.0,observed
+2012-11-06,2012,11,6,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-06,2012,11,6,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-06,2012,11,6,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-06,2012,11,6,Mumbai (CC),NECC,322.0,322.0,observed
-2012-11-06,2012,11,6,Mysuru,NECC,300.0,300.0,observed
-2012-11-06,2012,11,6,Namakkal,NECC,300.0,300.0,observed
-2012-11-06,2012,11,6,Pune,NECC,310.0,310.0,observed
-2012-11-06,2012,11,6,Raipur,NECC,295.0,295.0,observed
+2012-11-06,2012,11,6,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-06,2012,11,6,Mysuru,NECC,NA,312.0,previous_price
+2012-11-06,2012,11,6,Namakkal,NECC,NA,315.0,previous_price
+2012-11-06,2012,11,6,Pune,NECC,NA,322.0,previous_price
+2012-11-06,2012,11,6,Raipur,NECC,NA,310.0,previous_price
 2012-11-06,2012,11,6,Surat,NECC,NA,445.0,next_price
-2012-11-06,2012,11,6,Vijayawada,NECC,288.0,288.0,observed
-2012-11-06,2012,11,6,Vizag,NECC,280.0,280.0,observed
-2012-11-06,2012,11,6,W.Godavari,NECC,288.0,288.0,observed
-2012-11-06,2012,11,6,Warangal,NECC,296.0,296.0,observed
-2012-11-06,2012,11,6,Allahabad (CC),PREVAILING,314.0,314.0,observed
-2012-11-06,2012,11,6,Bhopal,PREVAILING,310.0,310.0,observed
-2012-11-06,2012,11,6,Indore (CC),PREVAILING,303.0,303.0,observed
-2012-11-06,2012,11,6,Jabalpur,PREVAILING,300.0,300.0,observed
-2012-11-06,2012,11,6,Kanpur (CC),PREVAILING,324.0,324.0,observed
-2012-11-06,2012,11,6,Luknow (CC),PREVAILING,340.0,340.0,observed
+2012-11-06,2012,11,6,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-06,2012,11,6,Vizag,NECC,NA,294.0,previous_price
+2012-11-06,2012,11,6,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-06,2012,11,6,Warangal,NECC,NA,296.0,previous_price
+2012-11-06,2012,11,6,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-06,2012,11,6,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-06,2012,11,6,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-06,2012,11,6,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-06,2012,11,6,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-06,2012,11,6,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-06,2012,11,6,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-06,2012,11,6,Nagpur,PREVAILING,270.0,270.0,observed
+2012-11-06,2012,11,6,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-06,2012,11,6,Patna,PREVAILING,NA,486.0,next_price
 2012-11-06,2012,11,6,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-06,2012,11,6,Varanasi (CC),PREVAILING,319.0,319.0,observed
-2012-11-07,2012,11,7,Ahmedabad,NECC,318.0,318.0,observed
-2012-11-07,2012,11,7,Ajmer,NECC,322.0,322.0,observed
+2012-11-06,2012,11,6,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-07,2012,11,7,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-07,2012,11,7,Ajmer,NECC,NA,308.0,previous_price
 2012-11-07,2012,11,7,Asansole,NECC,NA,500.0,next_price
-2012-11-07,2012,11,7,Barwala,NECC,318.0,318.0,observed
-2012-11-07,2012,11,7,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-07,2012,11,7,Barwala,NECC,NA,312.0,previous_price
+2012-11-07,2012,11,7,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-07,2012,11,7,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-07,2012,11,7,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-07,2012,11,7,Chennai (CC),NECC,305.0,305.0,observed
-2012-11-07,2012,11,7,Chittoor,NECC,298.0,298.0,observed
-2012-11-07,2012,11,7,Delhi (CC),NECC,330.0,330.0,observed
-2012-11-07,2012,11,7,E.Godavari,NECC,288.0,288.0,observed
+2012-11-07,2012,11,7,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-07,2012,11,7,Chittoor,NECC,NA,313.0,previous_price
+2012-11-07,2012,11,7,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-07,2012,11,7,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-07,2012,11,7,Hospet,NECC,NA,330.0,previous_price
-2012-11-07,2012,11,7,Hyderabad,NECC,292.0,292.0,observed
+2012-11-07,2012,11,7,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-07,2012,11,7,Jabalpur,NECC,NA,550.0,next_price
-2012-11-07,2012,11,7,Kolkata (WB),NECC,330.0,330.0,observed
-2012-11-07,2012,11,7,Ludhiana,NECC,312.0,312.0,observed
+2012-11-07,2012,11,7,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-07,2012,11,7,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-07,2012,11,7,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-07,2012,11,7,Mumbai (CC),NECC,322.0,322.0,observed
-2012-11-07,2012,11,7,Mysuru,NECC,300.0,300.0,observed
-2012-11-07,2012,11,7,Namakkal,NECC,300.0,300.0,observed
-2012-11-07,2012,11,7,Pune,NECC,322.0,322.0,observed
-2012-11-07,2012,11,7,Raipur,NECC,310.0,310.0,observed
+2012-11-07,2012,11,7,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-07,2012,11,7,Mysuru,NECC,NA,312.0,previous_price
+2012-11-07,2012,11,7,Namakkal,NECC,NA,315.0,previous_price
+2012-11-07,2012,11,7,Pune,NECC,NA,322.0,previous_price
+2012-11-07,2012,11,7,Raipur,NECC,NA,310.0,previous_price
 2012-11-07,2012,11,7,Surat,NECC,NA,445.0,next_price
-2012-11-07,2012,11,7,Vijayawada,NECC,288.0,288.0,observed
-2012-11-07,2012,11,7,Vizag,NECC,288.0,288.0,observed
-2012-11-07,2012,11,7,W.Godavari,NECC,288.0,288.0,observed
-2012-11-07,2012,11,7,Warangal,NECC,296.0,296.0,observed
-2012-11-07,2012,11,7,Allahabad (CC),PREVAILING,328.0,328.0,observed
-2012-11-07,2012,11,7,Bhopal,PREVAILING,315.0,315.0,observed
-2012-11-07,2012,11,7,Indore (CC),PREVAILING,310.0,310.0,observed
-2012-11-07,2012,11,7,Jabalpur,PREVAILING,315.0,315.0,observed
-2012-11-07,2012,11,7,Kanpur (CC),PREVAILING,328.0,328.0,observed
-2012-11-07,2012,11,7,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-07,2012,11,7,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-07,2012,11,7,Vizag,NECC,NA,294.0,previous_price
+2012-11-07,2012,11,7,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-07,2012,11,7,Warangal,NECC,NA,296.0,previous_price
+2012-11-07,2012,11,7,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-07,2012,11,7,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-07,2012,11,7,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-07,2012,11,7,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-07,2012,11,7,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-07,2012,11,7,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-07,2012,11,7,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-07,2012,11,7,Nagpur,PREVAILING,300.0,300.0,observed
+2012-11-07,2012,11,7,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-07,2012,11,7,Patna,PREVAILING,NA,486.0,next_price
 2012-11-07,2012,11,7,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-07,2012,11,7,Varanasi (CC),PREVAILING,333.0,333.0,observed
-2012-11-08,2012,11,8,Ahmedabad,NECC,322.0,322.0,observed
-2012-11-08,2012,11,8,Ajmer,NECC,315.0,315.0,observed
+2012-11-07,2012,11,7,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-08,2012,11,8,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-08,2012,11,8,Ajmer,NECC,NA,308.0,previous_price
 2012-11-08,2012,11,8,Asansole,NECC,NA,500.0,next_price
-2012-11-08,2012,11,8,Barwala,NECC,322.0,322.0,observed
-2012-11-08,2012,11,8,Bengaluru (CC),NECC,315.0,315.0,observed
+2012-11-08,2012,11,8,Barwala,NECC,NA,312.0,previous_price
+2012-11-08,2012,11,8,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-08,2012,11,8,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-08,2012,11,8,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-08,2012,11,8,Chennai (CC),NECC,320.0,320.0,observed
-2012-11-08,2012,11,8,Chittoor,NECC,313.0,313.0,observed
-2012-11-08,2012,11,8,Delhi (CC),NECC,333.0,333.0,observed
-2012-11-08,2012,11,8,E.Godavari,NECC,290.0,290.0,observed
+2012-11-08,2012,11,8,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-08,2012,11,8,Chittoor,NECC,NA,313.0,previous_price
+2012-11-08,2012,11,8,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-08,2012,11,8,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-08,2012,11,8,Hospet,NECC,NA,330.0,previous_price
-2012-11-08,2012,11,8,Hyderabad,NECC,295.0,295.0,observed
+2012-11-08,2012,11,8,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-08,2012,11,8,Jabalpur,NECC,NA,550.0,next_price
-2012-11-08,2012,11,8,Kolkata (WB),NECC,330.0,330.0,observed
-2012-11-08,2012,11,8,Ludhiana,NECC,316.0,316.0,observed
+2012-11-08,2012,11,8,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-08,2012,11,8,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-08,2012,11,8,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-08,2012,11,8,Mumbai (CC),NECC,326.0,326.0,observed
-2012-11-08,2012,11,8,Mysuru,NECC,325.0,325.0,observed
-2012-11-08,2012,11,8,Namakkal,NECC,325.0,325.0,observed
-2012-11-08,2012,11,8,Pune,NECC,326.0,326.0,observed
-2012-11-08,2012,11,8,Raipur,NECC,310.0,310.0,observed
+2012-11-08,2012,11,8,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-08,2012,11,8,Mysuru,NECC,NA,312.0,previous_price
+2012-11-08,2012,11,8,Namakkal,NECC,NA,315.0,previous_price
+2012-11-08,2012,11,8,Pune,NECC,NA,322.0,previous_price
+2012-11-08,2012,11,8,Raipur,NECC,NA,310.0,previous_price
 2012-11-08,2012,11,8,Surat,NECC,NA,445.0,next_price
-2012-11-08,2012,11,8,Vijayawada,NECC,290.0,290.0,observed
-2012-11-08,2012,11,8,Vizag,NECC,300.0,300.0,observed
-2012-11-08,2012,11,8,W.Godavari,NECC,290.0,290.0,observed
-2012-11-08,2012,11,8,Warangal,NECC,299.0,299.0,observed
-2012-11-08,2012,11,8,Allahabad (CC),PREVAILING,333.0,333.0,observed
-2012-11-08,2012,11,8,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-08,2012,11,8,Indore (CC),PREVAILING,315.0,315.0,observed
-2012-11-08,2012,11,8,Jabalpur,PREVAILING,325.0,325.0,observed
-2012-11-08,2012,11,8,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-08,2012,11,8,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-08,2012,11,8,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-08,2012,11,8,Vizag,NECC,NA,294.0,previous_price
+2012-11-08,2012,11,8,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-08,2012,11,8,Warangal,NECC,NA,296.0,previous_price
+2012-11-08,2012,11,8,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-08,2012,11,8,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-08,2012,11,8,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-08,2012,11,8,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-08,2012,11,8,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-08,2012,11,8,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-08,2012,11,8,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-08,2012,11,8,Nagpur,PREVAILING,305.0,305.0,observed
+2012-11-08,2012,11,8,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-08,2012,11,8,Patna,PREVAILING,NA,486.0,next_price
 2012-11-08,2012,11,8,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-08,2012,11,8,Varanasi (CC),PREVAILING,338.0,338.0,observed
-2012-11-09,2012,11,9,Ahmedabad,NECC,326.0,326.0,observed
-2012-11-09,2012,11,9,Ajmer,NECC,310.0,310.0,observed
+2012-11-08,2012,11,8,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-09,2012,11,9,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-09,2012,11,9,Ajmer,NECC,NA,308.0,previous_price
 2012-11-09,2012,11,9,Asansole,NECC,NA,500.0,next_price
-2012-11-09,2012,11,9,Barwala,NECC,318.0,318.0,observed
-2012-11-09,2012,11,9,Bengaluru (CC),NECC,325.0,325.0,observed
+2012-11-09,2012,11,9,Barwala,NECC,NA,312.0,previous_price
+2012-11-09,2012,11,9,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-09,2012,11,9,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-09,2012,11,9,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-09,2012,11,9,Chennai (CC),NECC,330.0,330.0,observed
-2012-11-09,2012,11,9,Chittoor,NECC,323.0,323.0,observed
-2012-11-09,2012,11,9,Delhi (CC),NECC,333.0,333.0,observed
-2012-11-09,2012,11,9,E.Godavari,NECC,292.0,292.0,observed
+2012-11-09,2012,11,9,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-09,2012,11,9,Chittoor,NECC,NA,313.0,previous_price
+2012-11-09,2012,11,9,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-09,2012,11,9,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-09,2012,11,9,Hospet,NECC,NA,330.0,previous_price
-2012-11-09,2012,11,9,Hyderabad,NECC,298.0,298.0,observed
+2012-11-09,2012,11,9,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-09,2012,11,9,Jabalpur,NECC,NA,550.0,next_price
-2012-11-09,2012,11,9,Kolkata (WB),NECC,332.0,332.0,observed
-2012-11-09,2012,11,9,Ludhiana,NECC,316.0,316.0,observed
+2012-11-09,2012,11,9,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-09,2012,11,9,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-09,2012,11,9,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-09,2012,11,9,Mumbai (CC),NECC,329.0,329.0,observed
-2012-11-09,2012,11,9,Mysuru,NECC,325.0,325.0,observed
-2012-11-09,2012,11,9,Namakkal,NECC,325.0,325.0,observed
-2012-11-09,2012,11,9,Pune,NECC,329.0,329.0,observed
-2012-11-09,2012,11,9,Raipur,NECC,325.0,325.0,observed
+2012-11-09,2012,11,9,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-09,2012,11,9,Mysuru,NECC,NA,312.0,previous_price
+2012-11-09,2012,11,9,Namakkal,NECC,NA,315.0,previous_price
+2012-11-09,2012,11,9,Pune,NECC,NA,322.0,previous_price
+2012-11-09,2012,11,9,Raipur,NECC,NA,310.0,previous_price
 2012-11-09,2012,11,9,Surat,NECC,NA,445.0,next_price
-2012-11-09,2012,11,9,Vijayawada,NECC,292.0,292.0,observed
-2012-11-09,2012,11,9,Vizag,NECC,302.0,302.0,observed
-2012-11-09,2012,11,9,W.Godavari,NECC,292.0,292.0,observed
-2012-11-09,2012,11,9,Warangal,NECC,302.0,302.0,observed
-2012-11-09,2012,11,9,Allahabad (CC),PREVAILING,333.0,333.0,observed
-2012-11-09,2012,11,9,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-09,2012,11,9,Indore (CC),PREVAILING,320.0,320.0,observed
-2012-11-09,2012,11,9,Jabalpur,PREVAILING,325.0,325.0,observed
-2012-11-09,2012,11,9,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-09,2012,11,9,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-09,2012,11,9,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-09,2012,11,9,Vizag,NECC,NA,294.0,previous_price
+2012-11-09,2012,11,9,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-09,2012,11,9,Warangal,NECC,NA,296.0,previous_price
+2012-11-09,2012,11,9,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-09,2012,11,9,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-09,2012,11,9,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-09,2012,11,9,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-09,2012,11,9,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-09,2012,11,9,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-09,2012,11,9,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-09,2012,11,9,Nagpur,PREVAILING,308.0,308.0,observed
+2012-11-09,2012,11,9,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-09,2012,11,9,Patna,PREVAILING,NA,486.0,next_price
 2012-11-09,2012,11,9,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-09,2012,11,9,Varanasi (CC),PREVAILING,338.0,338.0,observed
-2012-11-10,2012,11,10,Ahmedabad,NECC,329.0,329.0,observed
-2012-11-10,2012,11,10,Ajmer,NECC,310.0,310.0,observed
+2012-11-09,2012,11,9,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-10,2012,11,10,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-10,2012,11,10,Ajmer,NECC,NA,308.0,previous_price
 2012-11-10,2012,11,10,Asansole,NECC,NA,500.0,next_price
-2012-11-10,2012,11,10,Barwala,NECC,308.0,308.0,observed
-2012-11-10,2012,11,10,Bengaluru (CC),NECC,325.0,325.0,observed
+2012-11-10,2012,11,10,Barwala,NECC,NA,312.0,previous_price
+2012-11-10,2012,11,10,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-10,2012,11,10,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-10,2012,11,10,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-10,2012,11,10,Chennai (CC),NECC,330.0,330.0,observed
-2012-11-10,2012,11,10,Chittoor,NECC,323.0,323.0,observed
-2012-11-10,2012,11,10,Delhi (CC),NECC,333.0,333.0,observed
-2012-11-10,2012,11,10,E.Godavari,NECC,295.0,295.0,observed
+2012-11-10,2012,11,10,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-10,2012,11,10,Chittoor,NECC,NA,313.0,previous_price
+2012-11-10,2012,11,10,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-10,2012,11,10,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-10,2012,11,10,Hospet,NECC,NA,330.0,previous_price
-2012-11-10,2012,11,10,Hyderabad,NECC,300.0,300.0,observed
+2012-11-10,2012,11,10,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-10,2012,11,10,Jabalpur,NECC,NA,550.0,next_price
-2012-11-10,2012,11,10,Kolkata (WB),NECC,332.0,332.0,observed
-2012-11-10,2012,11,10,Ludhiana,NECC,316.0,316.0,observed
+2012-11-10,2012,11,10,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-10,2012,11,10,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-10,2012,11,10,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-10,2012,11,10,Mumbai (CC),NECC,332.0,332.0,observed
-2012-11-10,2012,11,10,Mysuru,NECC,327.0,327.0,observed
-2012-11-10,2012,11,10,Namakkal,NECC,330.0,330.0,observed
-2012-11-10,2012,11,10,Pune,NECC,332.0,332.0,observed
-2012-11-10,2012,11,10,Raipur,NECC,325.0,325.0,observed
+2012-11-10,2012,11,10,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-10,2012,11,10,Mysuru,NECC,NA,312.0,previous_price
+2012-11-10,2012,11,10,Namakkal,NECC,NA,315.0,previous_price
+2012-11-10,2012,11,10,Pune,NECC,NA,322.0,previous_price
+2012-11-10,2012,11,10,Raipur,NECC,NA,310.0,previous_price
 2012-11-10,2012,11,10,Surat,NECC,NA,445.0,next_price
-2012-11-10,2012,11,10,Vijayawada,NECC,295.0,295.0,observed
-2012-11-10,2012,11,10,Vizag,NECC,305.0,305.0,observed
-2012-11-10,2012,11,10,W.Godavari,NECC,295.0,295.0,observed
-2012-11-10,2012,11,10,Warangal,NECC,304.0,304.0,observed
-2012-11-10,2012,11,10,Allahabad (CC),PREVAILING,328.0,328.0,observed
-2012-11-10,2012,11,10,Bhopal,PREVAILING,335.0,335.0,observed
-2012-11-10,2012,11,10,Indore (CC),PREVAILING,320.0,320.0,observed
-2012-11-10,2012,11,10,Jabalpur,PREVAILING,325.0,325.0,observed
-2012-11-10,2012,11,10,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-10,2012,11,10,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-10,2012,11,10,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-10,2012,11,10,Vizag,NECC,NA,294.0,previous_price
+2012-11-10,2012,11,10,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-10,2012,11,10,Warangal,NECC,NA,296.0,previous_price
+2012-11-10,2012,11,10,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-10,2012,11,10,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-10,2012,11,10,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-10,2012,11,10,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-10,2012,11,10,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-10,2012,11,10,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-10,2012,11,10,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-10,2012,11,10,Nagpur,PREVAILING,310.0,310.0,observed
+2012-11-10,2012,11,10,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-10,2012,11,10,Patna,PREVAILING,NA,486.0,next_price
 2012-11-10,2012,11,10,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-10,2012,11,10,Varanasi (CC),PREVAILING,338.0,338.0,observed
-2012-11-11,2012,11,11,Ahmedabad,NECC,329.0,329.0,observed
-2012-11-11,2012,11,11,Ajmer,NECC,301.0,301.0,observed
+2012-11-10,2012,11,10,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-11,2012,11,11,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-11,2012,11,11,Ajmer,NECC,NA,308.0,previous_price
 2012-11-11,2012,11,11,Asansole,NECC,NA,500.0,next_price
-2012-11-11,2012,11,11,Barwala,NECC,310.0,310.0,observed
-2012-11-11,2012,11,11,Bengaluru (CC),NECC,325.0,325.0,observed
+2012-11-11,2012,11,11,Barwala,NECC,NA,312.0,previous_price
+2012-11-11,2012,11,11,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-11,2012,11,11,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-11,2012,11,11,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-11,2012,11,11,Chennai (CC),NECC,335.0,335.0,observed
-2012-11-11,2012,11,11,Chittoor,NECC,328.0,328.0,observed
-2012-11-11,2012,11,11,Delhi (CC),NECC,333.0,333.0,observed
-2012-11-11,2012,11,11,E.Godavari,NECC,297.0,297.0,observed
+2012-11-11,2012,11,11,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-11,2012,11,11,Chittoor,NECC,NA,313.0,previous_price
+2012-11-11,2012,11,11,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-11,2012,11,11,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-11,2012,11,11,Hospet,NECC,NA,330.0,previous_price
-2012-11-11,2012,11,11,Hyderabad,NECC,302.0,302.0,observed
+2012-11-11,2012,11,11,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-11,2012,11,11,Jabalpur,NECC,NA,550.0,next_price
-2012-11-11,2012,11,11,Kolkata (WB),NECC,340.0,340.0,observed
-2012-11-11,2012,11,11,Ludhiana,NECC,316.0,316.0,observed
+2012-11-11,2012,11,11,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-11,2012,11,11,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-11,2012,11,11,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-11,2012,11,11,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-11,2012,11,11,Mysuru,NECC,327.0,327.0,observed
-2012-11-11,2012,11,11,Namakkal,NECC,330.0,330.0,observed
-2012-11-11,2012,11,11,Pune,NECC,334.0,334.0,observed
-2012-11-11,2012,11,11,Raipur,NECC,325.0,325.0,observed
+2012-11-11,2012,11,11,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-11,2012,11,11,Mysuru,NECC,NA,312.0,previous_price
+2012-11-11,2012,11,11,Namakkal,NECC,NA,315.0,previous_price
+2012-11-11,2012,11,11,Pune,NECC,NA,322.0,previous_price
+2012-11-11,2012,11,11,Raipur,NECC,NA,310.0,previous_price
 2012-11-11,2012,11,11,Surat,NECC,NA,445.0,next_price
-2012-11-11,2012,11,11,Vijayawada,NECC,297.0,297.0,observed
-2012-11-11,2012,11,11,Vizag,NECC,305.0,305.0,observed
-2012-11-11,2012,11,11,W.Godavari,NECC,297.0,297.0,observed
-2012-11-11,2012,11,11,Warangal,NECC,306.0,306.0,observed
-2012-11-11,2012,11,11,Allahabad (CC),PREVAILING,324.0,324.0,observed
-2012-11-11,2012,11,11,Bhopal,PREVAILING,335.0,335.0,observed
-2012-11-11,2012,11,11,Indore (CC),PREVAILING,320.0,320.0,observed
-2012-11-11,2012,11,11,Jabalpur,PREVAILING,325.0,325.0,observed
-2012-11-11,2012,11,11,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-11,2012,11,11,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-11,2012,11,11,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-11,2012,11,11,Vizag,NECC,NA,294.0,previous_price
+2012-11-11,2012,11,11,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-11,2012,11,11,Warangal,NECC,NA,296.0,previous_price
+2012-11-11,2012,11,11,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-11,2012,11,11,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-11,2012,11,11,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-11,2012,11,11,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-11,2012,11,11,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-11,2012,11,11,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-11,2012,11,11,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-11,2012,11,11,Nagpur,PREVAILING,307.0,307.0,observed
+2012-11-11,2012,11,11,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-11,2012,11,11,Patna,PREVAILING,NA,486.0,next_price
 2012-11-11,2012,11,11,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-11,2012,11,11,Varanasi (CC),PREVAILING,328.0,328.0,observed
-2012-11-12,2012,11,12,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-12,2012,11,12,Ajmer,NECC,301.0,301.0,observed
+2012-11-11,2012,11,11,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-12,2012,11,12,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-12,2012,11,12,Ajmer,NECC,NA,308.0,previous_price
 2012-11-12,2012,11,12,Asansole,NECC,NA,500.0,next_price
-2012-11-12,2012,11,12,Barwala,NECC,310.0,310.0,observed
-2012-11-12,2012,11,12,Bengaluru (CC),NECC,325.0,325.0,observed
+2012-11-12,2012,11,12,Barwala,NECC,NA,312.0,previous_price
+2012-11-12,2012,11,12,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-12,2012,11,12,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-12,2012,11,12,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-12,2012,11,12,Chennai (CC),NECC,335.0,335.0,observed
-2012-11-12,2012,11,12,Chittoor,NECC,328.0,328.0,observed
-2012-11-12,2012,11,12,Delhi (CC),NECC,333.0,333.0,observed
-2012-11-12,2012,11,12,E.Godavari,NECC,297.0,297.0,observed
+2012-11-12,2012,11,12,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-12,2012,11,12,Chittoor,NECC,NA,313.0,previous_price
+2012-11-12,2012,11,12,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-12,2012,11,12,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-12,2012,11,12,Hospet,NECC,NA,330.0,previous_price
-2012-11-12,2012,11,12,Hyderabad,NECC,302.0,302.0,observed
+2012-11-12,2012,11,12,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-12,2012,11,12,Jabalpur,NECC,NA,550.0,next_price
-2012-11-12,2012,11,12,Kolkata (WB),NECC,340.0,340.0,observed
-2012-11-12,2012,11,12,Ludhiana,NECC,316.0,316.0,observed
+2012-11-12,2012,11,12,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-12,2012,11,12,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-12,2012,11,12,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-12,2012,11,12,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-12,2012,11,12,Mysuru,NECC,327.0,327.0,observed
-2012-11-12,2012,11,12,Namakkal,NECC,330.0,330.0,observed
-2012-11-12,2012,11,12,Pune,NECC,334.0,334.0,observed
-2012-11-12,2012,11,12,Raipur,NECC,325.0,325.0,observed
+2012-11-12,2012,11,12,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-12,2012,11,12,Mysuru,NECC,NA,312.0,previous_price
+2012-11-12,2012,11,12,Namakkal,NECC,NA,315.0,previous_price
+2012-11-12,2012,11,12,Pune,NECC,NA,322.0,previous_price
+2012-11-12,2012,11,12,Raipur,NECC,NA,310.0,previous_price
 2012-11-12,2012,11,12,Surat,NECC,NA,445.0,next_price
-2012-11-12,2012,11,12,Vijayawada,NECC,297.0,297.0,observed
-2012-11-12,2012,11,12,Vizag,NECC,305.0,305.0,observed
-2012-11-12,2012,11,12,W.Godavari,NECC,297.0,297.0,observed
-2012-11-12,2012,11,12,Warangal,NECC,306.0,306.0,observed
-2012-11-12,2012,11,12,Allahabad (CC),PREVAILING,324.0,324.0,observed
-2012-11-12,2012,11,12,Bhopal,PREVAILING,335.0,335.0,observed
-2012-11-12,2012,11,12,Indore (CC),PREVAILING,320.0,320.0,observed
-2012-11-12,2012,11,12,Jabalpur,PREVAILING,325.0,325.0,observed
-2012-11-12,2012,11,12,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-12,2012,11,12,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-12,2012,11,12,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-12,2012,11,12,Vizag,NECC,NA,294.0,previous_price
+2012-11-12,2012,11,12,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-12,2012,11,12,Warangal,NECC,NA,296.0,previous_price
+2012-11-12,2012,11,12,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-12,2012,11,12,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-12,2012,11,12,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-12,2012,11,12,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-12,2012,11,12,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-12,2012,11,12,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-12,2012,11,12,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-12,2012,11,12,Nagpur,PREVAILING,305.0,305.0,observed
+2012-11-12,2012,11,12,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-12,2012,11,12,Patna,PREVAILING,NA,486.0,next_price
 2012-11-12,2012,11,12,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-12,2012,11,12,Varanasi (CC),PREVAILING,324.0,324.0,observed
-2012-11-13,2012,11,13,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-13,2012,11,13,Ajmer,NECC,301.0,301.0,observed
+2012-11-12,2012,11,12,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-13,2012,11,13,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-13,2012,11,13,Ajmer,NECC,NA,308.0,previous_price
 2012-11-13,2012,11,13,Asansole,NECC,NA,500.0,next_price
-2012-11-13,2012,11,13,Barwala,NECC,300.0,300.0,observed
-2012-11-13,2012,11,13,Bengaluru (CC),NECC,325.0,325.0,observed
+2012-11-13,2012,11,13,Barwala,NECC,NA,312.0,previous_price
+2012-11-13,2012,11,13,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-13,2012,11,13,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-13,2012,11,13,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-13,2012,11,13,Chennai (CC),NECC,335.0,335.0,observed
-2012-11-13,2012,11,13,Chittoor,NECC,328.0,328.0,observed
-2012-11-13,2012,11,13,Delhi (CC),NECC,325.0,325.0,observed
-2012-11-13,2012,11,13,E.Godavari,NECC,297.0,297.0,observed
+2012-11-13,2012,11,13,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-13,2012,11,13,Chittoor,NECC,NA,313.0,previous_price
+2012-11-13,2012,11,13,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-13,2012,11,13,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-13,2012,11,13,Hospet,NECC,NA,330.0,previous_price
-2012-11-13,2012,11,13,Hyderabad,NECC,302.0,302.0,observed
+2012-11-13,2012,11,13,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-13,2012,11,13,Jabalpur,NECC,NA,550.0,next_price
-2012-11-13,2012,11,13,Kolkata (WB),NECC,340.0,340.0,observed
-2012-11-13,2012,11,13,Ludhiana,NECC,316.0,316.0,observed
+2012-11-13,2012,11,13,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-13,2012,11,13,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-13,2012,11,13,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-13,2012,11,13,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-13,2012,11,13,Mysuru,NECC,327.0,327.0,observed
-2012-11-13,2012,11,13,Namakkal,NECC,330.0,330.0,observed
-2012-11-13,2012,11,13,Pune,NECC,334.0,334.0,observed
-2012-11-13,2012,11,13,Raipur,NECC,325.0,325.0,observed
+2012-11-13,2012,11,13,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-13,2012,11,13,Mysuru,NECC,NA,312.0,previous_price
+2012-11-13,2012,11,13,Namakkal,NECC,NA,315.0,previous_price
+2012-11-13,2012,11,13,Pune,NECC,NA,322.0,previous_price
+2012-11-13,2012,11,13,Raipur,NECC,NA,310.0,previous_price
 2012-11-13,2012,11,13,Surat,NECC,NA,445.0,next_price
-2012-11-13,2012,11,13,Vijayawada,NECC,297.0,297.0,observed
-2012-11-13,2012,11,13,Vizag,NECC,305.0,305.0,observed
-2012-11-13,2012,11,13,W.Godavari,NECC,297.0,297.0,observed
-2012-11-13,2012,11,13,Warangal,NECC,306.0,306.0,observed
-2012-11-13,2012,11,13,Allahabad (CC),PREVAILING,324.0,324.0,observed
-2012-11-13,2012,11,13,Bhopal,PREVAILING,335.0,335.0,observed
-2012-11-13,2012,11,13,Indore (CC),PREVAILING,325.0,325.0,observed
-2012-11-13,2012,11,13,Jabalpur,PREVAILING,325.0,325.0,observed
-2012-11-13,2012,11,13,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-13,2012,11,13,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-13,2012,11,13,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-13,2012,11,13,Vizag,NECC,NA,294.0,previous_price
+2012-11-13,2012,11,13,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-13,2012,11,13,Warangal,NECC,NA,296.0,previous_price
+2012-11-13,2012,11,13,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-13,2012,11,13,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-13,2012,11,13,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-13,2012,11,13,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-13,2012,11,13,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-13,2012,11,13,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-13,2012,11,13,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-13,2012,11,13,Nagpur,PREVAILING,303.0,303.0,observed
+2012-11-13,2012,11,13,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-13,2012,11,13,Patna,PREVAILING,NA,486.0,next_price
 2012-11-13,2012,11,13,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-13,2012,11,13,Varanasi (CC),PREVAILING,324.0,324.0,observed
-2012-11-14,2012,11,14,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-14,2012,11,14,Ajmer,NECC,301.0,301.0,observed
+2012-11-13,2012,11,13,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-14,2012,11,14,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-14,2012,11,14,Ajmer,NECC,NA,308.0,previous_price
 2012-11-14,2012,11,14,Asansole,NECC,NA,500.0,next_price
-2012-11-14,2012,11,14,Barwala,NECC,300.0,300.0,observed
-2012-11-14,2012,11,14,Bengaluru (CC),NECC,325.0,325.0,observed
+2012-11-14,2012,11,14,Barwala,NECC,NA,312.0,previous_price
+2012-11-14,2012,11,14,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-14,2012,11,14,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-14,2012,11,14,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-14,2012,11,14,Chennai (CC),NECC,335.0,335.0,observed
-2012-11-14,2012,11,14,Chittoor,NECC,328.0,328.0,observed
-2012-11-14,2012,11,14,Delhi (CC),NECC,325.0,325.0,observed
-2012-11-14,2012,11,14,E.Godavari,NECC,297.0,297.0,observed
+2012-11-14,2012,11,14,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-14,2012,11,14,Chittoor,NECC,NA,313.0,previous_price
+2012-11-14,2012,11,14,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-14,2012,11,14,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-14,2012,11,14,Hospet,NECC,NA,330.0,previous_price
-2012-11-14,2012,11,14,Hyderabad,NECC,302.0,302.0,observed
+2012-11-14,2012,11,14,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-14,2012,11,14,Jabalpur,NECC,NA,550.0,next_price
-2012-11-14,2012,11,14,Kolkata (WB),NECC,340.0,340.0,observed
-2012-11-14,2012,11,14,Ludhiana,NECC,316.0,316.0,observed
+2012-11-14,2012,11,14,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-14,2012,11,14,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-14,2012,11,14,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-14,2012,11,14,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-14,2012,11,14,Mysuru,NECC,327.0,327.0,observed
-2012-11-14,2012,11,14,Namakkal,NECC,330.0,330.0,observed
-2012-11-14,2012,11,14,Pune,NECC,334.0,334.0,observed
-2012-11-14,2012,11,14,Raipur,NECC,325.0,325.0,observed
+2012-11-14,2012,11,14,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-14,2012,11,14,Mysuru,NECC,NA,312.0,previous_price
+2012-11-14,2012,11,14,Namakkal,NECC,NA,315.0,previous_price
+2012-11-14,2012,11,14,Pune,NECC,NA,322.0,previous_price
+2012-11-14,2012,11,14,Raipur,NECC,NA,310.0,previous_price
 2012-11-14,2012,11,14,Surat,NECC,NA,445.0,next_price
-2012-11-14,2012,11,14,Vijayawada,NECC,297.0,297.0,observed
-2012-11-14,2012,11,14,Vizag,NECC,305.0,305.0,observed
-2012-11-14,2012,11,14,W.Godavari,NECC,297.0,297.0,observed
-2012-11-14,2012,11,14,Warangal,NECC,306.0,306.0,observed
-2012-11-14,2012,11,14,Allahabad (CC),PREVAILING,324.0,324.0,observed
-2012-11-14,2012,11,14,Bhopal,PREVAILING,335.0,335.0,observed
-2012-11-14,2012,11,14,Indore (CC),PREVAILING,325.0,325.0,observed
-2012-11-14,2012,11,14,Jabalpur,PREVAILING,325.0,325.0,observed
-2012-11-14,2012,11,14,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-14,2012,11,14,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-14,2012,11,14,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-14,2012,11,14,Vizag,NECC,NA,294.0,previous_price
+2012-11-14,2012,11,14,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-14,2012,11,14,Warangal,NECC,NA,296.0,previous_price
+2012-11-14,2012,11,14,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-14,2012,11,14,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-14,2012,11,14,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-14,2012,11,14,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-14,2012,11,14,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-14,2012,11,14,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-14,2012,11,14,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-14,2012,11,14,Nagpur,PREVAILING,302.0,302.0,observed
+2012-11-14,2012,11,14,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-14,2012,11,14,Patna,PREVAILING,NA,486.0,next_price
 2012-11-14,2012,11,14,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-14,2012,11,14,Varanasi (CC),PREVAILING,324.0,324.0,observed
-2012-11-15,2012,11,15,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-15,2012,11,15,Ajmer,NECC,310.0,310.0,observed
+2012-11-14,2012,11,14,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-15,2012,11,15,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-15,2012,11,15,Ajmer,NECC,NA,308.0,previous_price
 2012-11-15,2012,11,15,Asansole,NECC,NA,500.0,next_price
-2012-11-15,2012,11,15,Barwala,NECC,302.0,302.0,observed
-2012-11-15,2012,11,15,Bengaluru (CC),NECC,325.0,325.0,observed
+2012-11-15,2012,11,15,Barwala,NECC,NA,312.0,previous_price
+2012-11-15,2012,11,15,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-15,2012,11,15,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-15,2012,11,15,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-15,2012,11,15,Chennai (CC),NECC,335.0,335.0,observed
-2012-11-15,2012,11,15,Chittoor,NECC,328.0,328.0,observed
-2012-11-15,2012,11,15,Delhi (CC),NECC,325.0,325.0,observed
-2012-11-15,2012,11,15,E.Godavari,NECC,297.0,297.0,observed
+2012-11-15,2012,11,15,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-15,2012,11,15,Chittoor,NECC,NA,313.0,previous_price
+2012-11-15,2012,11,15,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-15,2012,11,15,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-15,2012,11,15,Hospet,NECC,NA,330.0,previous_price
-2012-11-15,2012,11,15,Hyderabad,NECC,302.0,302.0,observed
+2012-11-15,2012,11,15,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-15,2012,11,15,Jabalpur,NECC,NA,550.0,next_price
-2012-11-15,2012,11,15,Kolkata (WB),NECC,325.0,325.0,observed
-2012-11-15,2012,11,15,Ludhiana,NECC,309.0,309.0,observed
+2012-11-15,2012,11,15,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-15,2012,11,15,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-15,2012,11,15,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-15,2012,11,15,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-15,2012,11,15,Mysuru,NECC,316.0,316.0,observed
-2012-11-15,2012,11,15,Namakkal,NECC,315.0,315.0,observed
-2012-11-15,2012,11,15,Pune,NECC,334.0,334.0,observed
-2012-11-15,2012,11,15,Raipur,NECC,325.0,325.0,observed
+2012-11-15,2012,11,15,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-15,2012,11,15,Mysuru,NECC,NA,312.0,previous_price
+2012-11-15,2012,11,15,Namakkal,NECC,NA,315.0,previous_price
+2012-11-15,2012,11,15,Pune,NECC,NA,322.0,previous_price
+2012-11-15,2012,11,15,Raipur,NECC,NA,310.0,previous_price
 2012-11-15,2012,11,15,Surat,NECC,NA,445.0,next_price
-2012-11-15,2012,11,15,Vijayawada,NECC,297.0,297.0,observed
-2012-11-15,2012,11,15,Vizag,NECC,305.0,305.0,observed
-2012-11-15,2012,11,15,W.Godavari,NECC,297.0,297.0,observed
-2012-11-15,2012,11,15,Warangal,NECC,306.0,306.0,observed
-2012-11-15,2012,11,15,Allahabad (CC),PREVAILING,324.0,324.0,observed
-2012-11-15,2012,11,15,Bhopal,PREVAILING,335.0,335.0,observed
-2012-11-15,2012,11,15,Indore (CC),PREVAILING,325.0,325.0,observed
-2012-11-15,2012,11,15,Jabalpur,PREVAILING,317.0,317.0,observed
-2012-11-15,2012,11,15,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-15,2012,11,15,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-15,2012,11,15,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-15,2012,11,15,Vizag,NECC,NA,294.0,previous_price
+2012-11-15,2012,11,15,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-15,2012,11,15,Warangal,NECC,NA,296.0,previous_price
+2012-11-15,2012,11,15,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-15,2012,11,15,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-15,2012,11,15,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-15,2012,11,15,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-15,2012,11,15,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-15,2012,11,15,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-15,2012,11,15,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-15,2012,11,15,Nagpur,PREVAILING,300.0,300.0,observed
+2012-11-15,2012,11,15,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-15,2012,11,15,Patna,PREVAILING,NA,486.0,next_price
 2012-11-15,2012,11,15,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-15,2012,11,15,Varanasi (CC),PREVAILING,324.0,324.0,observed
-2012-11-16,2012,11,16,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-16,2012,11,16,Ajmer,NECC,295.0,295.0,observed
+2012-11-15,2012,11,15,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-16,2012,11,16,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-16,2012,11,16,Ajmer,NECC,NA,308.0,previous_price
 2012-11-16,2012,11,16,Asansole,NECC,NA,500.0,next_price
-2012-11-16,2012,11,16,Barwala,NECC,308.0,308.0,observed
-2012-11-16,2012,11,16,Bengaluru (CC),NECC,315.0,315.0,observed
+2012-11-16,2012,11,16,Barwala,NECC,NA,312.0,previous_price
+2012-11-16,2012,11,16,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-16,2012,11,16,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-16,2012,11,16,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-16,2012,11,16,Chennai (CC),NECC,320.0,320.0,observed
-2012-11-16,2012,11,16,Chittoor,NECC,313.0,313.0,observed
-2012-11-16,2012,11,16,Delhi (CC),NECC,325.0,325.0,observed
-2012-11-16,2012,11,16,E.Godavari,NECC,297.0,297.0,observed
+2012-11-16,2012,11,16,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-16,2012,11,16,Chittoor,NECC,NA,313.0,previous_price
+2012-11-16,2012,11,16,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-16,2012,11,16,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-16,2012,11,16,Hospet,NECC,NA,330.0,previous_price
-2012-11-16,2012,11,16,Hyderabad,NECC,302.0,302.0,observed
+2012-11-16,2012,11,16,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-16,2012,11,16,Jabalpur,NECC,NA,550.0,next_price
-2012-11-16,2012,11,16,Kolkata (WB),NECC,322.0,322.0,observed
-2012-11-16,2012,11,16,Ludhiana,NECC,309.0,309.0,observed
+2012-11-16,2012,11,16,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-16,2012,11,16,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-16,2012,11,16,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-16,2012,11,16,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-16,2012,11,16,Mysuru,NECC,310.0,310.0,observed
-2012-11-16,2012,11,16,Namakkal,NECC,315.0,315.0,observed
-2012-11-16,2012,11,16,Pune,NECC,334.0,334.0,observed
-2012-11-16,2012,11,16,Raipur,NECC,325.0,325.0,observed
+2012-11-16,2012,11,16,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-16,2012,11,16,Mysuru,NECC,NA,312.0,previous_price
+2012-11-16,2012,11,16,Namakkal,NECC,NA,315.0,previous_price
+2012-11-16,2012,11,16,Pune,NECC,NA,322.0,previous_price
+2012-11-16,2012,11,16,Raipur,NECC,NA,310.0,previous_price
 2012-11-16,2012,11,16,Surat,NECC,NA,445.0,next_price
-2012-11-16,2012,11,16,Vijayawada,NECC,297.0,297.0,observed
-2012-11-16,2012,11,16,Vizag,NECC,305.0,305.0,observed
-2012-11-16,2012,11,16,W.Godavari,NECC,297.0,297.0,observed
-2012-11-16,2012,11,16,Warangal,NECC,306.0,306.0,observed
-2012-11-16,2012,11,16,Allahabad (CC),PREVAILING,321.0,321.0,observed
-2012-11-16,2012,11,16,Bhopal,PREVAILING,335.0,335.0,observed
-2012-11-16,2012,11,16,Indore (CC),PREVAILING,320.0,320.0,observed
-2012-11-16,2012,11,16,Jabalpur,PREVAILING,310.0,310.0,observed
-2012-11-16,2012,11,16,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-16,2012,11,16,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-16,2012,11,16,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-16,2012,11,16,Vizag,NECC,NA,294.0,previous_price
+2012-11-16,2012,11,16,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-16,2012,11,16,Warangal,NECC,NA,296.0,previous_price
+2012-11-16,2012,11,16,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-16,2012,11,16,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-16,2012,11,16,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-16,2012,11,16,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-16,2012,11,16,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-16,2012,11,16,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-16,2012,11,16,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-16,2012,11,16,Nagpur,PREVAILING,298.0,298.0,observed
+2012-11-16,2012,11,16,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-16,2012,11,16,Patna,PREVAILING,NA,486.0,next_price
 2012-11-16,2012,11,16,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-16,2012,11,16,Varanasi (CC),PREVAILING,326.0,326.0,observed
-2012-11-17,2012,11,17,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-17,2012,11,17,Ajmer,NECC,295.0,295.0,observed
+2012-11-16,2012,11,16,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-17,2012,11,17,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-17,2012,11,17,Ajmer,NECC,NA,308.0,previous_price
 2012-11-17,2012,11,17,Asansole,NECC,NA,500.0,next_price
-2012-11-17,2012,11,17,Barwala,NECC,297.0,297.0,observed
-2012-11-17,2012,11,17,Bengaluru (CC),NECC,315.0,315.0,observed
+2012-11-17,2012,11,17,Barwala,NECC,NA,312.0,previous_price
+2012-11-17,2012,11,17,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-17,2012,11,17,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-17,2012,11,17,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-17,2012,11,17,Chennai (CC),NECC,320.0,320.0,observed
-2012-11-17,2012,11,17,Chittoor,NECC,313.0,313.0,observed
-2012-11-17,2012,11,17,Delhi (CC),NECC,325.0,325.0,observed
-2012-11-17,2012,11,17,E.Godavari,NECC,297.0,297.0,observed
+2012-11-17,2012,11,17,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-17,2012,11,17,Chittoor,NECC,NA,313.0,previous_price
+2012-11-17,2012,11,17,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-17,2012,11,17,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-17,2012,11,17,Hospet,NECC,NA,330.0,previous_price
-2012-11-17,2012,11,17,Hyderabad,NECC,302.0,302.0,observed
+2012-11-17,2012,11,17,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-17,2012,11,17,Jabalpur,NECC,NA,550.0,next_price
-2012-11-17,2012,11,17,Kolkata (WB),NECC,320.0,320.0,observed
-2012-11-17,2012,11,17,Ludhiana,NECC,309.0,309.0,observed
+2012-11-17,2012,11,17,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-17,2012,11,17,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-17,2012,11,17,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-17,2012,11,17,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-17,2012,11,17,Mysuru,NECC,290.0,290.0,observed
-2012-11-17,2012,11,17,Namakkal,NECC,300.0,300.0,observed
-2012-11-17,2012,11,17,Pune,NECC,334.0,334.0,observed
-2012-11-17,2012,11,17,Raipur,NECC,310.0,310.0,observed
+2012-11-17,2012,11,17,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-17,2012,11,17,Mysuru,NECC,NA,312.0,previous_price
+2012-11-17,2012,11,17,Namakkal,NECC,NA,315.0,previous_price
+2012-11-17,2012,11,17,Pune,NECC,NA,322.0,previous_price
+2012-11-17,2012,11,17,Raipur,NECC,NA,310.0,previous_price
 2012-11-17,2012,11,17,Surat,NECC,NA,445.0,next_price
-2012-11-17,2012,11,17,Vijayawada,NECC,297.0,297.0,observed
-2012-11-17,2012,11,17,Vizag,NECC,305.0,305.0,observed
-2012-11-17,2012,11,17,W.Godavari,NECC,297.0,297.0,observed
-2012-11-17,2012,11,17,Warangal,NECC,306.0,306.0,observed
-2012-11-17,2012,11,17,Allahabad (CC),PREVAILING,321.0,321.0,observed
-2012-11-17,2012,11,17,Bhopal,PREVAILING,330.0,330.0,observed
-2012-11-17,2012,11,17,Indore (CC),PREVAILING,318.0,318.0,observed
-2012-11-17,2012,11,17,Jabalpur,PREVAILING,310.0,310.0,observed
-2012-11-17,2012,11,17,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-17,2012,11,17,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-17,2012,11,17,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-17,2012,11,17,Vizag,NECC,NA,294.0,previous_price
+2012-11-17,2012,11,17,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-17,2012,11,17,Warangal,NECC,NA,296.0,previous_price
+2012-11-17,2012,11,17,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-17,2012,11,17,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-17,2012,11,17,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-17,2012,11,17,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-17,2012,11,17,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-17,2012,11,17,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-17,2012,11,17,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-17,2012,11,17,Nagpur,PREVAILING,295.0,295.0,observed
+2012-11-17,2012,11,17,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-17,2012,11,17,Patna,PREVAILING,NA,486.0,next_price
 2012-11-17,2012,11,17,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-17,2012,11,17,Varanasi (CC),PREVAILING,324.0,324.0,observed
-2012-11-18,2012,11,18,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-18,2012,11,18,Ajmer,NECC,301.0,301.0,observed
+2012-11-17,2012,11,17,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-18,2012,11,18,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-18,2012,11,18,Ajmer,NECC,NA,308.0,previous_price
 2012-11-18,2012,11,18,Asansole,NECC,NA,500.0,next_price
-2012-11-18,2012,11,18,Barwala,NECC,307.0,307.0,observed
-2012-11-18,2012,11,18,Bengaluru (CC),NECC,295.0,295.0,observed
+2012-11-18,2012,11,18,Barwala,NECC,NA,312.0,previous_price
+2012-11-18,2012,11,18,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-18,2012,11,18,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-18,2012,11,18,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-18,2012,11,18,Chennai (CC),NECC,305.0,305.0,observed
-2012-11-18,2012,11,18,Chittoor,NECC,298.0,298.0,observed
-2012-11-18,2012,11,18,Delhi (CC),NECC,325.0,325.0,observed
-2012-11-18,2012,11,18,E.Godavari,NECC,297.0,297.0,observed
+2012-11-18,2012,11,18,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-18,2012,11,18,Chittoor,NECC,NA,313.0,previous_price
+2012-11-18,2012,11,18,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-18,2012,11,18,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-18,2012,11,18,Hospet,NECC,NA,330.0,previous_price
-2012-11-18,2012,11,18,Hyderabad,NECC,302.0,302.0,observed
+2012-11-18,2012,11,18,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-18,2012,11,18,Jabalpur,NECC,NA,550.0,next_price
-2012-11-18,2012,11,18,Kolkata (WB),NECC,325.0,325.0,observed
-2012-11-18,2012,11,18,Ludhiana,NECC,304.0,304.0,observed
+2012-11-18,2012,11,18,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-18,2012,11,18,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-18,2012,11,18,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-18,2012,11,18,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-18,2012,11,18,Mysuru,NECC,290.0,290.0,observed
-2012-11-18,2012,11,18,Namakkal,NECC,300.0,300.0,observed
-2012-11-18,2012,11,18,Pune,NECC,334.0,334.0,observed
-2012-11-18,2012,11,18,Raipur,NECC,310.0,310.0,observed
+2012-11-18,2012,11,18,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-18,2012,11,18,Mysuru,NECC,NA,312.0,previous_price
+2012-11-18,2012,11,18,Namakkal,NECC,NA,315.0,previous_price
+2012-11-18,2012,11,18,Pune,NECC,NA,322.0,previous_price
+2012-11-18,2012,11,18,Raipur,NECC,NA,310.0,previous_price
 2012-11-18,2012,11,18,Surat,NECC,NA,445.0,next_price
-2012-11-18,2012,11,18,Vijayawada,NECC,297.0,297.0,observed
-2012-11-18,2012,11,18,Vizag,NECC,305.0,305.0,observed
-2012-11-18,2012,11,18,W.Godavari,NECC,297.0,297.0,observed
-2012-11-18,2012,11,18,Warangal,NECC,306.0,306.0,observed
-2012-11-18,2012,11,18,Allahabad (CC),PREVAILING,321.0,321.0,observed
-2012-11-18,2012,11,18,Bhopal,PREVAILING,320.0,320.0,observed
-2012-11-18,2012,11,18,Indore (CC),PREVAILING,315.0,315.0,observed
-2012-11-18,2012,11,18,Jabalpur,PREVAILING,305.0,305.0,observed
-2012-11-18,2012,11,18,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-18,2012,11,18,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-18,2012,11,18,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-18,2012,11,18,Vizag,NECC,NA,294.0,previous_price
+2012-11-18,2012,11,18,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-18,2012,11,18,Warangal,NECC,NA,296.0,previous_price
+2012-11-18,2012,11,18,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-18,2012,11,18,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-18,2012,11,18,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-18,2012,11,18,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-18,2012,11,18,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-18,2012,11,18,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-18,2012,11,18,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-18,2012,11,18,Nagpur,PREVAILING,290.0,290.0,observed
+2012-11-18,2012,11,18,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-18,2012,11,18,Patna,PREVAILING,NA,486.0,next_price
 2012-11-18,2012,11,18,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-18,2012,11,18,Varanasi (CC),PREVAILING,329.0,329.0,observed
-2012-11-19,2012,11,19,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-19,2012,11,19,Ajmer,NECC,310.0,310.0,observed
+2012-11-18,2012,11,18,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-19,2012,11,19,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-19,2012,11,19,Ajmer,NECC,NA,308.0,previous_price
 2012-11-19,2012,11,19,Asansole,NECC,NA,500.0,next_price
-2012-11-19,2012,11,19,Barwala,NECC,309.0,309.0,observed
-2012-11-19,2012,11,19,Bengaluru (CC),NECC,295.0,295.0,observed
+2012-11-19,2012,11,19,Barwala,NECC,NA,312.0,previous_price
+2012-11-19,2012,11,19,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-19,2012,11,19,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-19,2012,11,19,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-19,2012,11,19,Chennai (CC),NECC,305.0,305.0,observed
-2012-11-19,2012,11,19,Chittoor,NECC,298.0,298.0,observed
-2012-11-19,2012,11,19,Delhi (CC),NECC,325.0,325.0,observed
-2012-11-19,2012,11,19,E.Godavari,NECC,297.0,297.0,observed
+2012-11-19,2012,11,19,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-19,2012,11,19,Chittoor,NECC,NA,313.0,previous_price
+2012-11-19,2012,11,19,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-19,2012,11,19,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-19,2012,11,19,Hospet,NECC,NA,330.0,previous_price
-2012-11-19,2012,11,19,Hyderabad,NECC,302.0,302.0,observed
+2012-11-19,2012,11,19,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-19,2012,11,19,Jabalpur,NECC,NA,550.0,next_price
-2012-11-19,2012,11,19,Kolkata (WB),NECC,325.0,325.0,observed
-2012-11-19,2012,11,19,Ludhiana,NECC,299.0,299.0,observed
+2012-11-19,2012,11,19,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-19,2012,11,19,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-19,2012,11,19,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-19,2012,11,19,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-19,2012,11,19,Mysuru,NECC,302.0,302.0,observed
-2012-11-19,2012,11,19,Namakkal,NECC,310.0,310.0,observed
-2012-11-19,2012,11,19,Pune,NECC,334.0,334.0,observed
-2012-11-19,2012,11,19,Raipur,NECC,310.0,310.0,observed
+2012-11-19,2012,11,19,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-19,2012,11,19,Mysuru,NECC,NA,312.0,previous_price
+2012-11-19,2012,11,19,Namakkal,NECC,NA,315.0,previous_price
+2012-11-19,2012,11,19,Pune,NECC,NA,322.0,previous_price
+2012-11-19,2012,11,19,Raipur,NECC,NA,310.0,previous_price
 2012-11-19,2012,11,19,Surat,NECC,NA,445.0,next_price
-2012-11-19,2012,11,19,Vijayawada,NECC,297.0,297.0,observed
-2012-11-19,2012,11,19,Vizag,NECC,305.0,305.0,observed
-2012-11-19,2012,11,19,W.Godavari,NECC,297.0,297.0,observed
-2012-11-19,2012,11,19,Warangal,NECC,306.0,306.0,observed
-2012-11-19,2012,11,19,Allahabad (CC),PREVAILING,324.0,324.0,observed
-2012-11-19,2012,11,19,Bhopal,PREVAILING,320.0,320.0,observed
-2012-11-19,2012,11,19,Indore (CC),PREVAILING,315.0,315.0,observed
-2012-11-19,2012,11,19,Jabalpur,PREVAILING,308.0,308.0,observed
-2012-11-19,2012,11,19,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-19,2012,11,19,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-19,2012,11,19,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-19,2012,11,19,Vizag,NECC,NA,294.0,previous_price
+2012-11-19,2012,11,19,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-19,2012,11,19,Warangal,NECC,NA,296.0,previous_price
+2012-11-19,2012,11,19,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-19,2012,11,19,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-19,2012,11,19,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-19,2012,11,19,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-19,2012,11,19,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-19,2012,11,19,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-19,2012,11,19,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-19,2012,11,19,Nagpur,PREVAILING,280.0,280.0,observed
+2012-11-19,2012,11,19,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-19,2012,11,19,Patna,PREVAILING,NA,486.0,next_price
 2012-11-19,2012,11,19,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-19,2012,11,19,Varanasi (CC),PREVAILING,338.0,338.0,observed
-2012-11-20,2012,11,20,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-20,2012,11,20,Ajmer,NECC,315.0,315.0,observed
+2012-11-19,2012,11,19,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-20,2012,11,20,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-20,2012,11,20,Ajmer,NECC,NA,308.0,previous_price
 2012-11-20,2012,11,20,Asansole,NECC,NA,500.0,next_price
-2012-11-20,2012,11,20,Barwala,NECC,314.0,314.0,observed
-2012-11-20,2012,11,20,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-20,2012,11,20,Barwala,NECC,NA,312.0,previous_price
+2012-11-20,2012,11,20,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-20,2012,11,20,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-20,2012,11,20,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-20,2012,11,20,Chennai (CC),NECC,310.0,310.0,observed
-2012-11-20,2012,11,20,Chittoor,NECC,293.0,293.0,observed
-2012-11-20,2012,11,20,Delhi (CC),NECC,325.0,325.0,observed
-2012-11-20,2012,11,20,E.Godavari,NECC,297.0,297.0,observed
+2012-11-20,2012,11,20,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-20,2012,11,20,Chittoor,NECC,NA,313.0,previous_price
+2012-11-20,2012,11,20,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-20,2012,11,20,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-20,2012,11,20,Hospet,NECC,NA,330.0,previous_price
-2012-11-20,2012,11,20,Hyderabad,NECC,302.0,302.0,observed
+2012-11-20,2012,11,20,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-20,2012,11,20,Jabalpur,NECC,NA,550.0,next_price
-2012-11-20,2012,11,20,Kolkata (WB),NECC,325.0,325.0,observed
-2012-11-20,2012,11,20,Ludhiana,NECC,308.0,308.0,observed
+2012-11-20,2012,11,20,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-20,2012,11,20,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-20,2012,11,20,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-20,2012,11,20,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-20,2012,11,20,Mysuru,NECC,302.0,302.0,observed
-2012-11-20,2012,11,20,Namakkal,NECC,310.0,310.0,observed
-2012-11-20,2012,11,20,Pune,NECC,334.0,334.0,observed
-2012-11-20,2012,11,20,Raipur,NECC,310.0,310.0,observed
+2012-11-20,2012,11,20,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-20,2012,11,20,Mysuru,NECC,NA,312.0,previous_price
+2012-11-20,2012,11,20,Namakkal,NECC,NA,315.0,previous_price
+2012-11-20,2012,11,20,Pune,NECC,NA,322.0,previous_price
+2012-11-20,2012,11,20,Raipur,NECC,NA,310.0,previous_price
 2012-11-20,2012,11,20,Surat,NECC,NA,445.0,next_price
-2012-11-20,2012,11,20,Vijayawada,NECC,297.0,297.0,observed
-2012-11-20,2012,11,20,Vizag,NECC,305.0,305.0,observed
-2012-11-20,2012,11,20,W.Godavari,NECC,297.0,297.0,observed
-2012-11-20,2012,11,20,Warangal,NECC,306.0,306.0,observed
-2012-11-20,2012,11,20,Allahabad (CC),PREVAILING,334.0,334.0,observed
-2012-11-20,2012,11,20,Bhopal,PREVAILING,320.0,320.0,observed
-2012-11-20,2012,11,20,Indore (CC),PREVAILING,305.0,305.0,observed
-2012-11-20,2012,11,20,Jabalpur,PREVAILING,313.0,313.0,observed
-2012-11-20,2012,11,20,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-20,2012,11,20,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-20,2012,11,20,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-20,2012,11,20,Vizag,NECC,NA,294.0,previous_price
+2012-11-20,2012,11,20,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-20,2012,11,20,Warangal,NECC,NA,296.0,previous_price
+2012-11-20,2012,11,20,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-20,2012,11,20,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-20,2012,11,20,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-20,2012,11,20,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-20,2012,11,20,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-20,2012,11,20,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-20,2012,11,20,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-20,2012,11,20,Nagpur,PREVAILING,290.0,290.0,observed
+2012-11-20,2012,11,20,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-20,2012,11,20,Patna,PREVAILING,NA,486.0,next_price
 2012-11-20,2012,11,20,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-20,2012,11,20,Varanasi (CC),PREVAILING,338.0,338.0,observed
-2012-11-21,2012,11,21,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-21,2012,11,21,Ajmer,NECC,310.0,310.0,observed
+2012-11-20,2012,11,20,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-21,2012,11,21,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-21,2012,11,21,Ajmer,NECC,NA,308.0,previous_price
 2012-11-21,2012,11,21,Asansole,NECC,NA,500.0,next_price
-2012-11-21,2012,11,21,Barwala,NECC,316.0,316.0,observed
-2012-11-21,2012,11,21,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-21,2012,11,21,Barwala,NECC,NA,312.0,previous_price
+2012-11-21,2012,11,21,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-21,2012,11,21,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-21,2012,11,21,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-21,2012,11,21,Chennai (CC),NECC,310.0,310.0,observed
-2012-11-21,2012,11,21,Chittoor,NECC,303.0,303.0,observed
-2012-11-21,2012,11,21,Delhi (CC),NECC,327.0,327.0,observed
-2012-11-21,2012,11,21,E.Godavari,NECC,297.0,297.0,observed
+2012-11-21,2012,11,21,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-21,2012,11,21,Chittoor,NECC,NA,313.0,previous_price
+2012-11-21,2012,11,21,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-21,2012,11,21,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-21,2012,11,21,Hospet,NECC,NA,330.0,previous_price
-2012-11-21,2012,11,21,Hyderabad,NECC,302.0,302.0,observed
+2012-11-21,2012,11,21,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-21,2012,11,21,Jabalpur,NECC,NA,550.0,next_price
-2012-11-21,2012,11,21,Kolkata (WB),NECC,325.0,325.0,observed
-2012-11-21,2012,11,21,Ludhiana,NECC,310.0,310.0,observed
+2012-11-21,2012,11,21,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-21,2012,11,21,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-21,2012,11,21,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-21,2012,11,21,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-21,2012,11,21,Mysuru,NECC,302.0,302.0,observed
-2012-11-21,2012,11,21,Namakkal,NECC,310.0,310.0,observed
-2012-11-21,2012,11,21,Pune,NECC,334.0,334.0,observed
-2012-11-21,2012,11,21,Raipur,NECC,300.0,300.0,observed
+2012-11-21,2012,11,21,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-21,2012,11,21,Mysuru,NECC,NA,312.0,previous_price
+2012-11-21,2012,11,21,Namakkal,NECC,NA,315.0,previous_price
+2012-11-21,2012,11,21,Pune,NECC,NA,322.0,previous_price
+2012-11-21,2012,11,21,Raipur,NECC,NA,310.0,previous_price
 2012-11-21,2012,11,21,Surat,NECC,NA,445.0,next_price
-2012-11-21,2012,11,21,Vijayawada,NECC,297.0,297.0,observed
-2012-11-21,2012,11,21,Vizag,NECC,305.0,305.0,observed
-2012-11-21,2012,11,21,W.Godavari,NECC,297.0,297.0,observed
-2012-11-21,2012,11,21,Warangal,NECC,306.0,306.0,observed
-2012-11-21,2012,11,21,Allahabad (CC),PREVAILING,333.0,333.0,observed
-2012-11-21,2012,11,21,Bhopal,PREVAILING,320.0,320.0,observed
-2012-11-21,2012,11,21,Indore (CC),PREVAILING,315.0,315.0,observed
-2012-11-21,2012,11,21,Jabalpur,PREVAILING,316.0,316.0,observed
-2012-11-21,2012,11,21,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-21,2012,11,21,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-21,2012,11,21,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-21,2012,11,21,Vizag,NECC,NA,294.0,previous_price
+2012-11-21,2012,11,21,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-21,2012,11,21,Warangal,NECC,NA,296.0,previous_price
+2012-11-21,2012,11,21,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-21,2012,11,21,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-21,2012,11,21,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-21,2012,11,21,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-21,2012,11,21,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-21,2012,11,21,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-21,2012,11,21,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-21,2012,11,21,Nagpur,PREVAILING,297.0,297.0,observed
+2012-11-21,2012,11,21,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-21,2012,11,21,Patna,PREVAILING,NA,486.0,next_price
 2012-11-21,2012,11,21,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-21,2012,11,21,Varanasi (CC),PREVAILING,338.0,338.0,observed
-2012-11-22,2012,11,22,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-22,2012,11,22,Ajmer,NECC,305.0,305.0,observed
+2012-11-21,2012,11,21,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-22,2012,11,22,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-22,2012,11,22,Ajmer,NECC,NA,308.0,previous_price
 2012-11-22,2012,11,22,Asansole,NECC,NA,500.0,next_price
-2012-11-22,2012,11,22,Barwala,NECC,310.0,310.0,observed
-2012-11-22,2012,11,22,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-22,2012,11,22,Barwala,NECC,NA,312.0,previous_price
+2012-11-22,2012,11,22,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-22,2012,11,22,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-22,2012,11,22,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-22,2012,11,22,Chennai (CC),NECC,310.0,310.0,observed
-2012-11-22,2012,11,22,Chittoor,NECC,303.0,303.0,observed
-2012-11-22,2012,11,22,Delhi (CC),NECC,327.0,327.0,observed
-2012-11-22,2012,11,22,E.Godavari,NECC,297.0,297.0,observed
+2012-11-22,2012,11,22,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-22,2012,11,22,Chittoor,NECC,NA,313.0,previous_price
+2012-11-22,2012,11,22,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-22,2012,11,22,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-22,2012,11,22,Hospet,NECC,NA,330.0,previous_price
-2012-11-22,2012,11,22,Hyderabad,NECC,302.0,302.0,observed
+2012-11-22,2012,11,22,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-22,2012,11,22,Jabalpur,NECC,NA,550.0,next_price
-2012-11-22,2012,11,22,Kolkata (WB),NECC,325.0,325.0,observed
-2012-11-22,2012,11,22,Ludhiana,NECC,310.0,310.0,observed
+2012-11-22,2012,11,22,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-22,2012,11,22,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-22,2012,11,22,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-22,2012,11,22,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-22,2012,11,22,Mysuru,NECC,302.0,302.0,observed
-2012-11-22,2012,11,22,Namakkal,NECC,310.0,310.0,observed
-2012-11-22,2012,11,22,Pune,NECC,334.0,334.0,observed
-2012-11-22,2012,11,22,Raipur,NECC,300.0,300.0,observed
+2012-11-22,2012,11,22,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-22,2012,11,22,Mysuru,NECC,NA,312.0,previous_price
+2012-11-22,2012,11,22,Namakkal,NECC,NA,315.0,previous_price
+2012-11-22,2012,11,22,Pune,NECC,NA,322.0,previous_price
+2012-11-22,2012,11,22,Raipur,NECC,NA,310.0,previous_price
 2012-11-22,2012,11,22,Surat,NECC,NA,445.0,next_price
-2012-11-22,2012,11,22,Vijayawada,NECC,297.0,297.0,observed
-2012-11-22,2012,11,22,Vizag,NECC,305.0,305.0,observed
-2012-11-22,2012,11,22,W.Godavari,NECC,297.0,297.0,observed
-2012-11-22,2012,11,22,Warangal,NECC,306.0,306.0,observed
-2012-11-22,2012,11,22,Allahabad (CC),PREVAILING,328.0,328.0,observed
-2012-11-22,2012,11,22,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-22,2012,11,22,Indore (CC),PREVAILING,320.0,320.0,observed
-2012-11-22,2012,11,22,Jabalpur,PREVAILING,316.0,316.0,observed
-2012-11-22,2012,11,22,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-22,2012,11,22,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-22,2012,11,22,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-22,2012,11,22,Vizag,NECC,NA,294.0,previous_price
+2012-11-22,2012,11,22,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-22,2012,11,22,Warangal,NECC,NA,296.0,previous_price
+2012-11-22,2012,11,22,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-22,2012,11,22,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-22,2012,11,22,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-22,2012,11,22,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-22,2012,11,22,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-22,2012,11,22,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-22,2012,11,22,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-22,2012,11,22,Nagpur,PREVAILING,300.0,300.0,observed
+2012-11-22,2012,11,22,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-22,2012,11,22,Patna,PREVAILING,NA,486.0,next_price
 2012-11-22,2012,11,22,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-22,2012,11,22,Varanasi (CC),PREVAILING,328.0,328.0,observed
-2012-11-23,2012,11,23,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-23,2012,11,23,Ajmer,NECC,305.0,305.0,observed
+2012-11-22,2012,11,22,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-23,2012,11,23,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-23,2012,11,23,Ajmer,NECC,NA,308.0,previous_price
 2012-11-23,2012,11,23,Asansole,NECC,NA,500.0,next_price
-2012-11-23,2012,11,23,Barwala,NECC,300.0,300.0,observed
-2012-11-23,2012,11,23,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-23,2012,11,23,Barwala,NECC,NA,312.0,previous_price
+2012-11-23,2012,11,23,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-23,2012,11,23,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-23,2012,11,23,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-23,2012,11,23,Chennai (CC),NECC,310.0,310.0,observed
-2012-11-23,2012,11,23,Chittoor,NECC,303.0,303.0,observed
-2012-11-23,2012,11,23,Delhi (CC),NECC,327.0,327.0,observed
-2012-11-23,2012,11,23,E.Godavari,NECC,297.0,297.0,observed
+2012-11-23,2012,11,23,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-23,2012,11,23,Chittoor,NECC,NA,313.0,previous_price
+2012-11-23,2012,11,23,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-23,2012,11,23,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-23,2012,11,23,Hospet,NECC,NA,330.0,previous_price
-2012-11-23,2012,11,23,Hyderabad,NECC,302.0,302.0,observed
+2012-11-23,2012,11,23,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-23,2012,11,23,Jabalpur,NECC,NA,550.0,next_price
-2012-11-23,2012,11,23,Kolkata (WB),NECC,325.0,325.0,observed
-2012-11-23,2012,11,23,Ludhiana,NECC,310.0,310.0,observed
+2012-11-23,2012,11,23,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-23,2012,11,23,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-23,2012,11,23,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-23,2012,11,23,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-23,2012,11,23,Mysuru,NECC,302.0,302.0,observed
-2012-11-23,2012,11,23,Namakkal,NECC,310.0,310.0,observed
-2012-11-23,2012,11,23,Pune,NECC,334.0,334.0,observed
-2012-11-23,2012,11,23,Raipur,NECC,300.0,300.0,observed
+2012-11-23,2012,11,23,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-23,2012,11,23,Mysuru,NECC,NA,312.0,previous_price
+2012-11-23,2012,11,23,Namakkal,NECC,NA,315.0,previous_price
+2012-11-23,2012,11,23,Pune,NECC,NA,322.0,previous_price
+2012-11-23,2012,11,23,Raipur,NECC,NA,310.0,previous_price
 2012-11-23,2012,11,23,Surat,NECC,NA,445.0,next_price
-2012-11-23,2012,11,23,Vijayawada,NECC,297.0,297.0,observed
-2012-11-23,2012,11,23,Vizag,NECC,305.0,305.0,observed
-2012-11-23,2012,11,23,W.Godavari,NECC,297.0,297.0,observed
-2012-11-23,2012,11,23,Warangal,NECC,306.0,306.0,observed
-2012-11-23,2012,11,23,Allahabad (CC),PREVAILING,328.0,328.0,observed
-2012-11-23,2012,11,23,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-23,2012,11,23,Indore (CC),PREVAILING,305.0,305.0,observed
-2012-11-23,2012,11,23,Jabalpur,PREVAILING,311.0,311.0,observed
-2012-11-23,2012,11,23,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-23,2012,11,23,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-23,2012,11,23,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-23,2012,11,23,Vizag,NECC,NA,294.0,previous_price
+2012-11-23,2012,11,23,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-23,2012,11,23,Warangal,NECC,NA,296.0,previous_price
+2012-11-23,2012,11,23,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-23,2012,11,23,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-23,2012,11,23,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-23,2012,11,23,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-23,2012,11,23,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-23,2012,11,23,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-23,2012,11,23,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-23,2012,11,23,Nagpur,PREVAILING,300.0,300.0,observed
+2012-11-23,2012,11,23,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-23,2012,11,23,Patna,PREVAILING,NA,486.0,next_price
 2012-11-23,2012,11,23,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-23,2012,11,23,Varanasi (CC),PREVAILING,328.0,328.0,observed
-2012-11-24,2012,11,24,Ahmedabad,NECC,330.0,330.0,observed
-2012-11-24,2012,11,24,Ajmer,NECC,302.0,302.0,observed
+2012-11-23,2012,11,23,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-24,2012,11,24,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-24,2012,11,24,Ajmer,NECC,NA,308.0,previous_price
 2012-11-24,2012,11,24,Asansole,NECC,NA,500.0,next_price
-2012-11-24,2012,11,24,Barwala,NECC,305.0,305.0,observed
-2012-11-24,2012,11,24,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-24,2012,11,24,Barwala,NECC,NA,312.0,previous_price
+2012-11-24,2012,11,24,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-24,2012,11,24,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-24,2012,11,24,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-24,2012,11,24,Chennai (CC),NECC,310.0,310.0,observed
-2012-11-24,2012,11,24,Chittoor,NECC,303.0,303.0,observed
-2012-11-24,2012,11,24,Delhi (CC),NECC,327.0,327.0,observed
-2012-11-24,2012,11,24,E.Godavari,NECC,297.0,297.0,observed
+2012-11-24,2012,11,24,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-24,2012,11,24,Chittoor,NECC,NA,313.0,previous_price
+2012-11-24,2012,11,24,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-24,2012,11,24,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-24,2012,11,24,Hospet,NECC,NA,330.0,previous_price
-2012-11-24,2012,11,24,Hyderabad,NECC,302.0,302.0,observed
+2012-11-24,2012,11,24,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-24,2012,11,24,Jabalpur,NECC,NA,550.0,next_price
-2012-11-24,2012,11,24,Kolkata (WB),NECC,320.0,320.0,observed
-2012-11-24,2012,11,24,Ludhiana,NECC,310.0,310.0,observed
+2012-11-24,2012,11,24,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-24,2012,11,24,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-24,2012,11,24,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-24,2012,11,24,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-24,2012,11,24,Mysuru,NECC,302.0,302.0,observed
-2012-11-24,2012,11,24,Namakkal,NECC,310.0,310.0,observed
-2012-11-24,2012,11,24,Pune,NECC,334.0,334.0,observed
-2012-11-24,2012,11,24,Raipur,NECC,300.0,300.0,observed
+2012-11-24,2012,11,24,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-24,2012,11,24,Mysuru,NECC,NA,312.0,previous_price
+2012-11-24,2012,11,24,Namakkal,NECC,NA,315.0,previous_price
+2012-11-24,2012,11,24,Pune,NECC,NA,322.0,previous_price
+2012-11-24,2012,11,24,Raipur,NECC,NA,310.0,previous_price
 2012-11-24,2012,11,24,Surat,NECC,NA,445.0,next_price
-2012-11-24,2012,11,24,Vijayawada,NECC,297.0,297.0,observed
-2012-11-24,2012,11,24,Vizag,NECC,305.0,305.0,observed
-2012-11-24,2012,11,24,W.Godavari,NECC,297.0,297.0,observed
-2012-11-24,2012,11,24,Warangal,NECC,306.0,306.0,observed
-2012-11-24,2012,11,24,Allahabad (CC),PREVAILING,328.0,328.0,observed
-2012-11-24,2012,11,24,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-24,2012,11,24,Indore (CC),PREVAILING,310.0,310.0,observed
-2012-11-24,2012,11,24,Jabalpur,PREVAILING,305.0,305.0,observed
-2012-11-24,2012,11,24,Kanpur (CC),PREVAILING,338.0,338.0,observed
-2012-11-24,2012,11,24,Luknow (CC),PREVAILING,343.0,343.0,observed
+2012-11-24,2012,11,24,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-24,2012,11,24,Vizag,NECC,NA,294.0,previous_price
+2012-11-24,2012,11,24,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-24,2012,11,24,Warangal,NECC,NA,296.0,previous_price
+2012-11-24,2012,11,24,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-24,2012,11,24,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-24,2012,11,24,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-24,2012,11,24,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-24,2012,11,24,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-24,2012,11,24,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-24,2012,11,24,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-24,2012,11,24,Nagpur,PREVAILING,296.0,296.0,observed
+2012-11-24,2012,11,24,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-24,2012,11,24,Patna,PREVAILING,NA,486.0,next_price
 2012-11-24,2012,11,24,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-24,2012,11,24,Varanasi (CC),PREVAILING,328.0,328.0,observed
-2012-11-25,2012,11,25,Ahmedabad,NECC,310.0,310.0,observed
-2012-11-25,2012,11,25,Ajmer,NECC,302.0,302.0,observed
+2012-11-24,2012,11,24,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-25,2012,11,25,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-25,2012,11,25,Ajmer,NECC,NA,308.0,previous_price
 2012-11-25,2012,11,25,Asansole,NECC,NA,500.0,next_price
-2012-11-25,2012,11,25,Barwala,NECC,300.0,300.0,observed
-2012-11-25,2012,11,25,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-25,2012,11,25,Barwala,NECC,NA,312.0,previous_price
+2012-11-25,2012,11,25,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-25,2012,11,25,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-25,2012,11,25,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-25,2012,11,25,Chennai (CC),NECC,310.0,310.0,observed
-2012-11-25,2012,11,25,Chittoor,NECC,303.0,303.0,observed
-2012-11-25,2012,11,25,Delhi (CC),NECC,327.0,327.0,observed
-2012-11-25,2012,11,25,E.Godavari,NECC,297.0,297.0,observed
+2012-11-25,2012,11,25,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-25,2012,11,25,Chittoor,NECC,NA,313.0,previous_price
+2012-11-25,2012,11,25,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-25,2012,11,25,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-25,2012,11,25,Hospet,NECC,NA,330.0,previous_price
-2012-11-25,2012,11,25,Hyderabad,NECC,302.0,302.0,observed
+2012-11-25,2012,11,25,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-25,2012,11,25,Jabalpur,NECC,NA,550.0,next_price
-2012-11-25,2012,11,25,Kolkata (WB),NECC,320.0,320.0,observed
-2012-11-25,2012,11,25,Ludhiana,NECC,310.0,310.0,observed
+2012-11-25,2012,11,25,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-25,2012,11,25,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-25,2012,11,25,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-25,2012,11,25,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-25,2012,11,25,Mysuru,NECC,302.0,302.0,observed
-2012-11-25,2012,11,25,Namakkal,NECC,310.0,310.0,observed
-2012-11-25,2012,11,25,Pune,NECC,334.0,334.0,observed
-2012-11-25,2012,11,25,Raipur,NECC,300.0,300.0,observed
+2012-11-25,2012,11,25,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-25,2012,11,25,Mysuru,NECC,NA,312.0,previous_price
+2012-11-25,2012,11,25,Namakkal,NECC,NA,315.0,previous_price
+2012-11-25,2012,11,25,Pune,NECC,NA,322.0,previous_price
+2012-11-25,2012,11,25,Raipur,NECC,NA,310.0,previous_price
 2012-11-25,2012,11,25,Surat,NECC,NA,445.0,next_price
-2012-11-25,2012,11,25,Vijayawada,NECC,297.0,297.0,observed
-2012-11-25,2012,11,25,Vizag,NECC,305.0,305.0,observed
-2012-11-25,2012,11,25,W.Godavari,NECC,297.0,297.0,observed
-2012-11-25,2012,11,25,Warangal,NECC,306.0,306.0,observed
-2012-11-25,2012,11,25,Allahabad (CC),PREVAILING,324.0,324.0,observed
-2012-11-25,2012,11,25,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-25,2012,11,25,Indore (CC),PREVAILING,305.0,305.0,observed
-2012-11-25,2012,11,25,Jabalpur,PREVAILING,302.0,302.0,observed
-2012-11-25,2012,11,25,Kanpur (CC),PREVAILING,328.0,328.0,observed
-2012-11-25,2012,11,25,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-25,2012,11,25,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-25,2012,11,25,Vizag,NECC,NA,294.0,previous_price
+2012-11-25,2012,11,25,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-25,2012,11,25,Warangal,NECC,NA,296.0,previous_price
+2012-11-25,2012,11,25,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-25,2012,11,25,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-25,2012,11,25,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-25,2012,11,25,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-25,2012,11,25,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-25,2012,11,25,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-25,2012,11,25,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-25,2012,11,25,Nagpur,PREVAILING,294.0,294.0,observed
+2012-11-25,2012,11,25,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-25,2012,11,25,Patna,PREVAILING,NA,486.0,next_price
 2012-11-25,2012,11,25,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-25,2012,11,25,Varanasi (CC),PREVAILING,324.0,324.0,observed
-2012-11-26,2012,11,26,Ahmedabad,NECC,310.0,310.0,observed
-2012-11-26,2012,11,26,Ajmer,NECC,300.0,300.0,observed
+2012-11-25,2012,11,25,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-26,2012,11,26,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-26,2012,11,26,Ajmer,NECC,NA,308.0,previous_price
 2012-11-26,2012,11,26,Asansole,NECC,NA,500.0,next_price
-2012-11-26,2012,11,26,Barwala,NECC,300.0,300.0,observed
-2012-11-26,2012,11,26,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-26,2012,11,26,Barwala,NECC,NA,312.0,previous_price
+2012-11-26,2012,11,26,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-26,2012,11,26,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-26,2012,11,26,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-26,2012,11,26,Chennai (CC),NECC,310.0,310.0,observed
-2012-11-26,2012,11,26,Chittoor,NECC,303.0,303.0,observed
-2012-11-26,2012,11,26,Delhi (CC),NECC,327.0,327.0,observed
-2012-11-26,2012,11,26,E.Godavari,NECC,297.0,297.0,observed
+2012-11-26,2012,11,26,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-26,2012,11,26,Chittoor,NECC,NA,313.0,previous_price
+2012-11-26,2012,11,26,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-26,2012,11,26,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-26,2012,11,26,Hospet,NECC,NA,330.0,previous_price
-2012-11-26,2012,11,26,Hyderabad,NECC,302.0,302.0,observed
+2012-11-26,2012,11,26,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-26,2012,11,26,Jabalpur,NECC,NA,550.0,next_price
-2012-11-26,2012,11,26,Kolkata (WB),NECC,320.0,320.0,observed
-2012-11-26,2012,11,26,Ludhiana,NECC,294.0,294.0,observed
+2012-11-26,2012,11,26,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-26,2012,11,26,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-26,2012,11,26,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-26,2012,11,26,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-26,2012,11,26,Mysuru,NECC,302.0,302.0,observed
-2012-11-26,2012,11,26,Namakkal,NECC,310.0,310.0,observed
-2012-11-26,2012,11,26,Pune,NECC,334.0,334.0,observed
-2012-11-26,2012,11,26,Raipur,NECC,300.0,300.0,observed
+2012-11-26,2012,11,26,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-26,2012,11,26,Mysuru,NECC,NA,312.0,previous_price
+2012-11-26,2012,11,26,Namakkal,NECC,NA,315.0,previous_price
+2012-11-26,2012,11,26,Pune,NECC,NA,322.0,previous_price
+2012-11-26,2012,11,26,Raipur,NECC,NA,310.0,previous_price
 2012-11-26,2012,11,26,Surat,NECC,NA,445.0,next_price
-2012-11-26,2012,11,26,Vijayawada,NECC,297.0,297.0,observed
-2012-11-26,2012,11,26,Vizag,NECC,305.0,305.0,observed
-2012-11-26,2012,11,26,W.Godavari,NECC,297.0,297.0,observed
-2012-11-26,2012,11,26,Warangal,NECC,306.0,306.0,observed
-2012-11-26,2012,11,26,Allahabad (CC),PREVAILING,319.0,319.0,observed
-2012-11-26,2012,11,26,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-26,2012,11,26,Indore (CC),PREVAILING,305.0,305.0,observed
-2012-11-26,2012,11,26,Jabalpur,PREVAILING,302.0,302.0,observed
-2012-11-26,2012,11,26,Kanpur (CC),PREVAILING,328.0,328.0,observed
-2012-11-26,2012,11,26,Luknow (CC),PREVAILING,347.0,347.0,observed
+2012-11-26,2012,11,26,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-26,2012,11,26,Vizag,NECC,NA,294.0,previous_price
+2012-11-26,2012,11,26,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-26,2012,11,26,Warangal,NECC,NA,296.0,previous_price
+2012-11-26,2012,11,26,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-26,2012,11,26,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-26,2012,11,26,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-26,2012,11,26,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-26,2012,11,26,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-26,2012,11,26,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-26,2012,11,26,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-26,2012,11,26,Nagpur,PREVAILING,290.0,290.0,observed
+2012-11-26,2012,11,26,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-26,2012,11,26,Patna,PREVAILING,NA,486.0,next_price
 2012-11-26,2012,11,26,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-26,2012,11,26,Varanasi (CC),PREVAILING,319.0,319.0,observed
-2012-11-27,2012,11,27,Ahmedabad,NECC,305.0,305.0,observed
-2012-11-27,2012,11,27,Ajmer,NECC,300.0,300.0,observed
+2012-11-26,2012,11,26,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-27,2012,11,27,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-27,2012,11,27,Ajmer,NECC,NA,308.0,previous_price
 2012-11-27,2012,11,27,Asansole,NECC,NA,500.0,next_price
-2012-11-27,2012,11,27,Barwala,NECC,300.0,300.0,observed
-2012-11-27,2012,11,27,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-27,2012,11,27,Barwala,NECC,NA,312.0,previous_price
+2012-11-27,2012,11,27,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-27,2012,11,27,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-27,2012,11,27,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-27,2012,11,27,Chennai (CC),NECC,310.0,310.0,observed
-2012-11-27,2012,11,27,Chittoor,NECC,303.0,303.0,observed
-2012-11-27,2012,11,27,Delhi (CC),NECC,327.0,327.0,observed
-2012-11-27,2012,11,27,E.Godavari,NECC,297.0,297.0,observed
+2012-11-27,2012,11,27,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-27,2012,11,27,Chittoor,NECC,NA,313.0,previous_price
+2012-11-27,2012,11,27,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-27,2012,11,27,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-27,2012,11,27,Hospet,NECC,NA,330.0,previous_price
-2012-11-27,2012,11,27,Hyderabad,NECC,302.0,302.0,observed
+2012-11-27,2012,11,27,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-27,2012,11,27,Jabalpur,NECC,NA,550.0,next_price
-2012-11-27,2012,11,27,Kolkata (WB),NECC,315.0,315.0,observed
-2012-11-27,2012,11,27,Ludhiana,NECC,304.0,304.0,observed
+2012-11-27,2012,11,27,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-27,2012,11,27,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-27,2012,11,27,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-27,2012,11,27,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-27,2012,11,27,Mysuru,NECC,302.0,302.0,observed
-2012-11-27,2012,11,27,Namakkal,NECC,310.0,310.0,observed
-2012-11-27,2012,11,27,Pune,NECC,334.0,334.0,observed
-2012-11-27,2012,11,27,Raipur,NECC,300.0,300.0,observed
+2012-11-27,2012,11,27,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-27,2012,11,27,Mysuru,NECC,NA,312.0,previous_price
+2012-11-27,2012,11,27,Namakkal,NECC,NA,315.0,previous_price
+2012-11-27,2012,11,27,Pune,NECC,NA,322.0,previous_price
+2012-11-27,2012,11,27,Raipur,NECC,NA,310.0,previous_price
 2012-11-27,2012,11,27,Surat,NECC,NA,445.0,next_price
-2012-11-27,2012,11,27,Vijayawada,NECC,297.0,297.0,observed
-2012-11-27,2012,11,27,Vizag,NECC,305.0,305.0,observed
-2012-11-27,2012,11,27,W.Godavari,NECC,297.0,297.0,observed
-2012-11-27,2012,11,27,Warangal,NECC,306.0,306.0,observed
-2012-11-27,2012,11,27,Allahabad (CC),PREVAILING,314.0,314.0,observed
-2012-11-27,2012,11,27,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-27,2012,11,27,Indore (CC),PREVAILING,303.0,303.0,observed
-2012-11-27,2012,11,27,Jabalpur,PREVAILING,302.0,302.0,observed
-2012-11-27,2012,11,27,Kanpur (CC),PREVAILING,328.0,328.0,observed
-2012-11-27,2012,11,27,Luknow (CC),PREVAILING,340.0,340.0,observed
+2012-11-27,2012,11,27,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-27,2012,11,27,Vizag,NECC,NA,294.0,previous_price
+2012-11-27,2012,11,27,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-27,2012,11,27,Warangal,NECC,NA,296.0,previous_price
+2012-11-27,2012,11,27,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-27,2012,11,27,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-27,2012,11,27,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-27,2012,11,27,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-27,2012,11,27,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-27,2012,11,27,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-27,2012,11,27,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-27,2012,11,27,Nagpur,PREVAILING,286.0,286.0,observed
+2012-11-27,2012,11,27,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-27,2012,11,27,Patna,PREVAILING,NA,486.0,next_price
 2012-11-27,2012,11,27,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-27,2012,11,27,Varanasi (CC),PREVAILING,319.0,319.0,observed
-2012-11-28,2012,11,28,Ahmedabad,NECC,305.0,305.0,observed
-2012-11-28,2012,11,28,Ajmer,NECC,295.0,295.0,observed
+2012-11-27,2012,11,27,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-28,2012,11,28,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-28,2012,11,28,Ajmer,NECC,NA,308.0,previous_price
 2012-11-28,2012,11,28,Asansole,NECC,NA,500.0,next_price
-2012-11-28,2012,11,28,Barwala,NECC,295.0,295.0,observed
-2012-11-28,2012,11,28,Bengaluru (CC),NECC,305.0,305.0,observed
+2012-11-28,2012,11,28,Barwala,NECC,NA,312.0,previous_price
+2012-11-28,2012,11,28,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-28,2012,11,28,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-28,2012,11,28,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-28,2012,11,28,Chennai (CC),NECC,310.0,310.0,observed
-2012-11-28,2012,11,28,Chittoor,NECC,303.0,303.0,observed
-2012-11-28,2012,11,28,Delhi (CC),NECC,327.0,327.0,observed
-2012-11-28,2012,11,28,E.Godavari,NECC,297.0,297.0,observed
+2012-11-28,2012,11,28,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-28,2012,11,28,Chittoor,NECC,NA,313.0,previous_price
+2012-11-28,2012,11,28,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-28,2012,11,28,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-28,2012,11,28,Hospet,NECC,NA,330.0,previous_price
-2012-11-28,2012,11,28,Hyderabad,NECC,302.0,302.0,observed
+2012-11-28,2012,11,28,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-28,2012,11,28,Jabalpur,NECC,NA,550.0,next_price
-2012-11-28,2012,11,28,Kolkata (WB),NECC,315.0,315.0,observed
-2012-11-28,2012,11,28,Ludhiana,NECC,299.0,299.0,observed
+2012-11-28,2012,11,28,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-28,2012,11,28,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-28,2012,11,28,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-28,2012,11,28,Mumbai (CC),NECC,334.0,334.0,observed
-2012-11-28,2012,11,28,Mysuru,NECC,272.0,272.0,observed
-2012-11-28,2012,11,28,Namakkal,NECC,275.0,275.0,observed
-2012-11-28,2012,11,28,Pune,NECC,334.0,334.0,observed
-2012-11-28,2012,11,28,Raipur,NECC,290.0,290.0,observed
+2012-11-28,2012,11,28,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-28,2012,11,28,Mysuru,NECC,NA,312.0,previous_price
+2012-11-28,2012,11,28,Namakkal,NECC,NA,315.0,previous_price
+2012-11-28,2012,11,28,Pune,NECC,NA,322.0,previous_price
+2012-11-28,2012,11,28,Raipur,NECC,NA,310.0,previous_price
 2012-11-28,2012,11,28,Surat,NECC,NA,445.0,next_price
-2012-11-28,2012,11,28,Vijayawada,NECC,297.0,297.0,observed
-2012-11-28,2012,11,28,Vizag,NECC,305.0,305.0,observed
-2012-11-28,2012,11,28,W.Godavari,NECC,297.0,297.0,observed
-2012-11-28,2012,11,28,Warangal,NECC,306.0,306.0,observed
-2012-11-28,2012,11,28,Allahabad (CC),PREVAILING,311.0,311.0,observed
-2012-11-28,2012,11,28,Bhopal,PREVAILING,325.0,325.0,observed
-2012-11-28,2012,11,28,Indore (CC),PREVAILING,290.0,290.0,observed
-2012-11-28,2012,11,28,Jabalpur,PREVAILING,302.0,302.0,observed
-2012-11-28,2012,11,28,Kanpur (CC),PREVAILING,328.0,328.0,observed
-2012-11-28,2012,11,28,Luknow (CC),PREVAILING,340.0,340.0,observed
+2012-11-28,2012,11,28,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-28,2012,11,28,Vizag,NECC,NA,294.0,previous_price
+2012-11-28,2012,11,28,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-28,2012,11,28,Warangal,NECC,NA,296.0,previous_price
+2012-11-28,2012,11,28,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-28,2012,11,28,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-28,2012,11,28,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-28,2012,11,28,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-28,2012,11,28,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-28,2012,11,28,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-28,2012,11,28,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-28,2012,11,28,Nagpur,PREVAILING,284.0,284.0,observed
+2012-11-28,2012,11,28,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-28,2012,11,28,Patna,PREVAILING,NA,486.0,next_price
 2012-11-28,2012,11,28,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-28,2012,11,28,Varanasi (CC),PREVAILING,321.0,321.0,observed
-2012-11-29,2012,11,29,Ahmedabad,NECC,290.0,290.0,observed
-2012-11-29,2012,11,29,Ajmer,NECC,295.0,295.0,observed
+2012-11-28,2012,11,28,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-29,2012,11,29,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-29,2012,11,29,Ajmer,NECC,NA,308.0,previous_price
 2012-11-29,2012,11,29,Asansole,NECC,NA,500.0,next_price
-2012-11-29,2012,11,29,Barwala,NECC,293.0,293.0,observed
-2012-11-29,2012,11,29,Bengaluru (CC),NECC,275.0,275.0,observed
+2012-11-29,2012,11,29,Barwala,NECC,NA,312.0,previous_price
+2012-11-29,2012,11,29,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-29,2012,11,29,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-29,2012,11,29,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-29,2012,11,29,Chennai (CC),NECC,290.0,290.0,observed
-2012-11-29,2012,11,29,Chittoor,NECC,283.0,283.0,observed
-2012-11-29,2012,11,29,Delhi (CC),NECC,317.0,317.0,observed
-2012-11-29,2012,11,29,E.Godavari,NECC,282.0,282.0,observed
+2012-11-29,2012,11,29,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-29,2012,11,29,Chittoor,NECC,NA,313.0,previous_price
+2012-11-29,2012,11,29,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-29,2012,11,29,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-29,2012,11,29,Hospet,NECC,NA,330.0,previous_price
-2012-11-29,2012,11,29,Hyderabad,NECC,287.0,287.0,observed
+2012-11-29,2012,11,29,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-29,2012,11,29,Jabalpur,NECC,NA,550.0,next_price
-2012-11-29,2012,11,29,Kolkata (WB),NECC,310.0,310.0,observed
-2012-11-29,2012,11,29,Ludhiana,NECC,299.0,299.0,observed
+2012-11-29,2012,11,29,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-29,2012,11,29,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-29,2012,11,29,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-29,2012,11,29,Mumbai (CC),NECC,319.0,319.0,observed
-2012-11-29,2012,11,29,Mysuru,NECC,272.0,272.0,observed
-2012-11-29,2012,11,29,Namakkal,NECC,275.0,275.0,observed
-2012-11-29,2012,11,29,Pune,NECC,319.0,319.0,observed
-2012-11-29,2012,11,29,Raipur,NECC,290.0,290.0,observed
+2012-11-29,2012,11,29,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-29,2012,11,29,Mysuru,NECC,NA,312.0,previous_price
+2012-11-29,2012,11,29,Namakkal,NECC,NA,315.0,previous_price
+2012-11-29,2012,11,29,Pune,NECC,NA,322.0,previous_price
+2012-11-29,2012,11,29,Raipur,NECC,NA,310.0,previous_price
 2012-11-29,2012,11,29,Surat,NECC,NA,445.0,next_price
-2012-11-29,2012,11,29,Vijayawada,NECC,282.0,282.0,observed
-2012-11-29,2012,11,29,Vizag,NECC,290.0,290.0,observed
-2012-11-29,2012,11,29,W.Godavari,NECC,282.0,282.0,observed
-2012-11-29,2012,11,29,Warangal,NECC,291.0,291.0,observed
-2012-11-29,2012,11,29,Allahabad (CC),PREVAILING,309.0,309.0,observed
-2012-11-29,2012,11,29,Bhopal,PREVAILING,315.0,315.0,observed
-2012-11-29,2012,11,29,Indore (CC),PREVAILING,290.0,290.0,observed
-2012-11-29,2012,11,29,Jabalpur,PREVAILING,298.0,298.0,observed
-2012-11-29,2012,11,29,Kanpur (CC),PREVAILING,319.0,319.0,observed
-2012-11-29,2012,11,29,Luknow (CC),PREVAILING,340.0,340.0,observed
+2012-11-29,2012,11,29,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-29,2012,11,29,Vizag,NECC,NA,294.0,previous_price
+2012-11-29,2012,11,29,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-29,2012,11,29,Warangal,NECC,NA,296.0,previous_price
+2012-11-29,2012,11,29,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-29,2012,11,29,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-29,2012,11,29,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-29,2012,11,29,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-29,2012,11,29,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-29,2012,11,29,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-29,2012,11,29,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-29,2012,11,29,Nagpur,PREVAILING,280.0,280.0,observed
+2012-11-29,2012,11,29,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-29,2012,11,29,Patna,PREVAILING,NA,486.0,next_price
 2012-11-29,2012,11,29,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-29,2012,11,29,Varanasi (CC),PREVAILING,319.0,319.0,observed
-2012-11-30,2012,11,30,Ahmedabad,NECC,290.0,290.0,observed
-2012-11-30,2012,11,30,Ajmer,NECC,292.0,292.0,observed
+2012-11-29,2012,11,29,Varanasi (CC),PREVAILING,NA,338.0,previous_price
+2012-11-30,2012,11,30,Ahmedabad,NECC,NA,316.0,previous_price
+2012-11-30,2012,11,30,Ajmer,NECC,NA,308.0,previous_price
 2012-11-30,2012,11,30,Asansole,NECC,NA,500.0,next_price
-2012-11-30,2012,11,30,Barwala,NECC,301.0,301.0,observed
-2012-11-30,2012,11,30,Bengaluru (CC),NECC,275.0,275.0,observed
+2012-11-30,2012,11,30,Barwala,NECC,NA,312.0,previous_price
+2012-11-30,2012,11,30,Bengaluru (CC),NECC,NA,312.0,previous_price
 2012-11-30,2012,11,30,Brahmapur (OD),NECC,NA,305.0,next_price
 2012-11-30,2012,11,30,Burdwan (CC),NECC,NA,504.0,next_price
-2012-11-30,2012,11,30,Chennai (CC),NECC,280.0,280.0,observed
-2012-11-30,2012,11,30,Chittoor,NECC,273.0,273.0,observed
-2012-11-30,2012,11,30,Delhi (CC),NECC,317.0,317.0,observed
-2012-11-30,2012,11,30,E.Godavari,NECC,274.0,274.0,observed
+2012-11-30,2012,11,30,Chennai (CC),NECC,NA,320.0,previous_price
+2012-11-30,2012,11,30,Chittoor,NECC,NA,313.0,previous_price
+2012-11-30,2012,11,30,Delhi (CC),NECC,NA,331.0,previous_price
+2012-11-30,2012,11,30,E.Godavari,NECC,NA,288.0,previous_price
 2012-11-30,2012,11,30,Hospet,NECC,NA,330.0,previous_price
-2012-11-30,2012,11,30,Hyderabad,NECC,279.0,279.0,observed
+2012-11-30,2012,11,30,Hyderabad,NECC,NA,292.0,previous_price
 2012-11-30,2012,11,30,Jabalpur,NECC,NA,550.0,next_price
-2012-11-30,2012,11,30,Kolkata (WB),NECC,310.0,310.0,observed
-2012-11-30,2012,11,30,Ludhiana,NECC,299.0,299.0,observed
+2012-11-30,2012,11,30,Kolkata (WB),NECC,NA,340.0,previous_price
+2012-11-30,2012,11,30,Ludhiana,NECC,NA,314.0,previous_price
 2012-11-30,2012,11,30,Midnapur (KOL),NECC,NA,504.0,next_price
-2012-11-30,2012,11,30,Mumbai (CC),NECC,311.0,311.0,observed
-2012-11-30,2012,11,30,Mysuru,NECC,272.0,272.0,observed
-2012-11-30,2012,11,30,Namakkal,NECC,275.0,275.0,observed
-2012-11-30,2012,11,30,Pune,NECC,311.0,311.0,observed
-2012-11-30,2012,11,30,Raipur,NECC,290.0,290.0,observed
+2012-11-30,2012,11,30,Mumbai (CC),NECC,NA,322.0,previous_price
+2012-11-30,2012,11,30,Mysuru,NECC,NA,312.0,previous_price
+2012-11-30,2012,11,30,Namakkal,NECC,NA,315.0,previous_price
+2012-11-30,2012,11,30,Pune,NECC,NA,322.0,previous_price
+2012-11-30,2012,11,30,Raipur,NECC,NA,310.0,previous_price
 2012-11-30,2012,11,30,Surat,NECC,NA,445.0,next_price
-2012-11-30,2012,11,30,Vijayawada,NECC,274.0,274.0,observed
-2012-11-30,2012,11,30,Vizag,NECC,282.0,282.0,observed
-2012-11-30,2012,11,30,W.Godavari,NECC,274.0,274.0,observed
-2012-11-30,2012,11,30,Warangal,NECC,283.0,283.0,observed
-2012-11-30,2012,11,30,Allahabad (CC),PREVAILING,309.0,309.0,observed
-2012-11-30,2012,11,30,Bhopal,PREVAILING,315.0,315.0,observed
-2012-11-30,2012,11,30,Indore (CC),PREVAILING,290.0,290.0,observed
-2012-11-30,2012,11,30,Jabalpur,PREVAILING,294.0,294.0,observed
-2012-11-30,2012,11,30,Kanpur (CC),PREVAILING,319.0,319.0,observed
-2012-11-30,2012,11,30,Luknow (CC),PREVAILING,340.0,340.0,observed
+2012-11-30,2012,11,30,Vijayawada,NECC,NA,288.0,previous_price
+2012-11-30,2012,11,30,Vizag,NECC,NA,294.0,previous_price
+2012-11-30,2012,11,30,W.Godavari,NECC,NA,288.0,previous_price
+2012-11-30,2012,11,30,Warangal,NECC,NA,296.0,previous_price
+2012-11-30,2012,11,30,Allahabad (CC),PREVAILING,NA,321.0,previous_price
+2012-11-30,2012,11,30,Bhopal,PREVAILING,NA,325.0,previous_price
+2012-11-30,2012,11,30,Indore (CC),PREVAILING,NA,312.0,previous_price
+2012-11-30,2012,11,30,Jabalpur,PREVAILING,NA,313.0,previous_price
+2012-11-30,2012,11,30,Kanpur (CC),PREVAILING,NA,333.0,previous_price
+2012-11-30,2012,11,30,Luknow (CC),PREVAILING,NA,345.0,previous_price
 2012-11-30,2012,11,30,Muzaffurpur (CC),PREVAILING,NA,490.0,next_price
-2012-11-30,2012,11,30,Nagpur,PREVAILING,280.0,280.0,observed
+2012-11-30,2012,11,30,Nagpur,PREVAILING,NA,300.0,previous_price
 2012-11-30,2012,11,30,Patna,PREVAILING,NA,486.0,next_price
 2012-11-30,2012,11,30,Ranchi  (CC),PREVAILING,NA,500.0,next_price
-2012-11-30,2012,11,30,Varanasi (CC),PREVAILING,319.0,319.0,observed
+2012-11-30,2012,11,30,Varanasi (CC),PREVAILING,NA,338.0,previous_price
 2012-12-01,2012,12,1,Ahmedabad,NECC,290.0,290.0,observed
 2012-12-01,2012,12,1,Ajmer,NECC,310.0,310.0,observed
 2012-12-01,2012,12,1,Asansole,NECC,NA,500.0,next_price
@@ -249317,3 +249317,41 @@ date,year,month,day,market,category,price,price_filled,fill_method
 2026-12-18,2026,12,18,Patna,PREVAILING,720.0,720.0,observed
 2026-12-18,2026,12,18,Ranchi  (CC),PREVAILING,700.0,700.0,observed
 2026-12-18,2026,12,18,Varanasi (CC),PREVAILING,710.0,710.0,observed
+2026-12-19,2026,12,19,Ahmedabad,NECC,NA,650.0,previous_price
+2026-12-19,2026,12,19,Ajmer,NECC,NA,665.0,previous_price
+2026-12-19,2026,12,19,Asansole,NECC,NA,420.0,previous_price
+2026-12-19,2026,12,19,Barwala,NECC,668.0,668.0,observed
+2026-12-19,2026,12,19,Bengaluru (CC),NECC,670.0,670.0,observed
+2026-12-19,2026,12,19,Brahmapur (OD),NECC,680.0,680.0,observed
+2026-12-19,2026,12,19,Burdwan (CC),NECC,NA,420.0,previous_price
+2026-12-19,2026,12,19,Chennai (CC),NECC,675.0,675.0,observed
+2026-12-19,2026,12,19,Chittoor,NECC,NA,658.0,previous_price
+2026-12-19,2026,12,19,Delhi (CC),NECC,710.0,710.0,observed
+2026-12-19,2026,12,19,E.Godavari,NECC,650.0,650.0,observed
+2026-12-19,2026,12,19,Hospet,NECC,610.0,610.0,observed
+2026-12-19,2026,12,19,Hyderabad,NECC,645.0,645.0,observed
+2026-12-19,2026,12,19,Jabalpur,NECC,680.0,680.0,observed
+2026-12-19,2026,12,19,Kolkata (WB),NECC,715.0,715.0,observed
+2026-12-19,2026,12,19,Ludhiana,NECC,668.0,668.0,observed
+2026-12-19,2026,12,19,Midnapur (KOL),NECC,NA,420.0,previous_price
+2026-12-19,2026,12,19,Mumbai (CC),NECC,700.0,700.0,observed
+2026-12-19,2026,12,19,Mysuru,NECC,675.0,675.0,observed
+2026-12-19,2026,12,19,Namakkal,NECC,605.0,605.0,observed
+2026-12-19,2026,12,19,Pune,NECC,701.0,701.0,observed
+2026-12-19,2026,12,19,Raipur,NECC,653.0,653.0,observed
+2026-12-19,2026,12,19,Surat,NECC,NA,665.0,previous_price
+2026-12-19,2026,12,19,Vijayawada,NECC,690.0,690.0,observed
+2026-12-19,2026,12,19,Vizag,NECC,650.0,650.0,observed
+2026-12-19,2026,12,19,W.Godavari,NECC,650.0,650.0,observed
+2026-12-19,2026,12,19,Warangal,NECC,NA,637.0,previous_price
+2026-12-19,2026,12,19,Allahabad (CC),PREVAILING,720.0,720.0,observed
+2026-12-19,2026,12,19,Bhopal,PREVAILING,700.0,700.0,observed
+2026-12-19,2026,12,19,Indore (CC),PREVAILING,NA,660.0,previous_price
+2026-12-19,2026,12,19,Jabalpur,PREVAILING,NA,535.0,previous_price
+2026-12-19,2026,12,19,Kanpur (CC),PREVAILING,710.0,710.0,observed
+2026-12-19,2026,12,19,Luknow (CC),PREVAILING,727.0,727.0,observed
+2026-12-19,2026,12,19,Muzaffurpur (CC),PREVAILING,730.0,730.0,observed
+2026-12-19,2026,12,19,Nagpur,PREVAILING,670.0,670.0,observed
+2026-12-19,2026,12,19,Patna,PREVAILING,730.0,730.0,observed
+2026-12-19,2026,12,19,Ranchi  (CC),PREVAILING,710.0,710.0,observed
+2026-12-19,2026,12,19,Varanasi (CC),PREVAILING,719.0,719.0,observed
