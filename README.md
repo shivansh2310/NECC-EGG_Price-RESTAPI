@@ -1,4 +1,4 @@
-# NECC Egg Price API
+# NECC Egg Price API V2
 
 A small data pipeline and REST API for daily egg price data from the
 [NECC website](https://www.e2necc.com/home/eggprice).
@@ -13,7 +13,7 @@ The project has two parts:
 - Scrapes historical and current NECC egg prices.
 - Caches monthly source HTML under `raw_html/`.
 - Produces a daily CSV with raw and filled prices.
-- Fills short missing gaps with linear interpolation, then falls back to previous/next prices.
+- Estimates only bounded gaps up to three days. All other missing prices remain empty.
 - Provides filterable REST endpoints by date, market, category, and pagination.
 - Includes CORS support for dashboard clients.
 - Includes a health endpoint for deployment checks.
@@ -25,6 +25,10 @@ The project has two parts:
 ```text
 egg_api/
 ├── api.py
+├── analytics/                # V2 calculation engines
+├── dataset.py                 # Data snapshot and serialized result cache
+├── operations.py              # Request budgets and freshness policy
+├── monitor.py                 # Snapshot and deployment checks
 ├── scraper.py
 ├── requirements.txt
 ├── cron_setup.txt
@@ -34,7 +38,7 @@ egg_api/
 └── logs/                      # optional cron logs
 ```
 
-Generated files such as `necc_egg_prices_daily.csv`, `raw_html/`, `logs/`, and `.venv/` are ignored by Git.
+The CSV is a tracked deployment snapshot. Raw HTML, logs and the virtual environment stay local.
 
 ## Setup
 
@@ -60,11 +64,11 @@ The API runs the scraper automatically on startup if the CSV is missing. You can
 ```bash
 .venv/bin/python scraper.py \
   --start-date 2009-01-01 \
-  --end-date 2026-06-11 \
-  --output necc_egg_prices_daily.csv
+  --end-date 2026-12-22 \
+  --output /tmp/necc-history-example.csv
 ```
 
-For a normal daily refresh, the defaults are enough:
+An existing CSV is refreshed incrementally. The last published month and its predecessor are rechecked along with newer reports. New observations supersede earlier quotes while blanks cannot erase existing prices. Use a separate output path to test a different range. Use `--rebuild` only to deliberately replace the complete snapshot.
 
 ```bash
 .venv/bin/python scraper.py --output necc_egg_prices_daily.csv
@@ -74,7 +78,7 @@ Useful options:
 
 - `--raw-dir raw_html` changes where downloaded monthly HTML is cached.
 - `--no-cache` downloads pages again even when cached HTML exists.
-- `--interpolation-limit-days 15` controls the maximum missing gap filled by linear interpolation.
+- `--interpolation-limit-days 3` controls the maximum missing gap filled by linear interpolation.
 
 The output CSV columns are:
 
@@ -92,7 +96,7 @@ Start the server:
 
 On first run, if `necc_egg_prices_daily.csv` does not exist, the API will automatically run the scraper to generate the full dataset before serving requests.
 
-The API refreshes data daily at 09:00 by default. Override the schedule with the `REFRESH_TIME` environment variable:
+The API refreshes data daily at 09:00 IST by default. Override the schedule with the `REFRESH_TIME` environment variable:
 
 ```bash
 REFRESH_TIME=06:00 .venv/bin/uvicorn api:app --host 0.0.0.0 --port 8000
@@ -115,7 +119,15 @@ http://localhost:8000/docs
 | GET | `/prices/markets` | Available market names |
 | GET | `/prices/categories` | Available categories |
 | GET | `/prices/stats` | Mean, min, max, and count by market/category |
-| POST | `/admin/refresh` | Trigger an immediate data refresh from the NECC website |
+| GET | `/analytics/dashboard` | Default 365-day index, coverage, markets and sparklines |
+| GET | `/analytics/quality` | Per-market data quality split by category |
+| POST | `/admin/refresh` | Requires a configured private `REFRESH_TOKEN` and matching bearer header |
+
+The legacy unfiltered `/analytics/snapshot` only returns markets with all three comparisons. Use `?include_incomplete=true` or `/analytics/dashboard` for every current quote, including null comparisons.
+
+Analytics use observed NECC prices by default. Set `use_filled=true` to include short-gap estimates in historical analytics. Forecasts train on past information only. Use `/prices/markets?category=NECC&active_only=true` to list reporting markets. For historical detail set `exact=true` on `/prices`. The interactive `/docs` lists the rest of the endpoints.
+
+Run `.venv/bin/python -m pip install pytest` and `.venv/bin/python -m pytest -q` to check refresh logic, index consistency and API responses.
 
 Example:
 
@@ -139,39 +151,21 @@ The API includes a built-in scheduler that runs the scraper once per day at the 
 
 The scheduler logs refresh activity to stdout. The `/health` endpoint reports `last_refreshed` and `next_refresh` times.
 
-### Alternative: Cron
+### External scheduling
 
-If you prefer to manage scheduling externally, you can disable the built-in scheduler by not starting uvicorn (not recommended for simple deployments). Alternatively, use cron to run the scraper separately and call the manual refresh endpoint:
+Set `REFRESH_TIME` to an empty string to disable in-process scheduling when using external refreshes. The GitHub Actions workflow commits updated CSV snapshots. Use one API process for local scheduling and manual refreshes. The lock and response cache are per process.
 
-```bash
-0 9 * * * cd /absolute/path/to/egg_api && /absolute/path/to/egg_api/.venv/bin/python scraper.py --output necc_egg_prices_daily.csv && curl -X POST http://localhost:8000/admin/refresh >> logs/cron.log 2>&1
-```
+## Release operations
 
-`cron_setup.txt` contains the same example for quick copying.
+The versioned CSV is the durable baseline. Use one application process for the internal scheduler, refresh lock and in-memory cache. Requests for the same uncached calculation share work. At most four distinct calculations run concurrently per API process. When capacity stays saturated for five seconds, the API returns 503 and a retry delay.
 
-## Production Notes
+- Set `REQUESTS_PER_MINUTE` to adjust the default budget of 120 requests per client address per minute. A client can initially use a full minute of capacity. Capacity replenishes continuously. The refresh endpoint has a separate budget of three per minute. The API replies with 429 and `Retry-After` when the budget is spent. Configure the server to trust forwarding headers only from your own proxy.
+- `/health` stays available during stale-data incidents. It distinguishes snapshot load time, latest observation, refresh attempt and failure. The feed is fresh when the latest observation is dated today or yesterday in India.
+- The daily workflow runs the tests and checks the CSV before committing any change to main. The independent **Price freshness** workflow runs at 10:47 and 17:47 IST. Both workflows surface failures as failed GitHub Actions runs. Enable Actions failure notifications on GitHub for the team responsible for the service.
+- To include the deployed API in monitoring, set the API repository variable `EGG_API_URL` to its public base URL. Without that variable the monitor checks the tracked CSV only. Run `.venv/bin/python monitor.py --url http://127.0.0.1:8000` for a local check.
+- Use the paired terminal repository's `make verify` to update generated analytics and test both projects. Independent edits in the API copy stop synchronization so they can be reviewed safely.
 
-For a simple production deployment, install Gunicorn first:
-
-```bash
-.venv/bin/pip install gunicorn
-```
-
-Then run:
-
-```bash
-.venv/bin/gunicorn \
-  -k uvicorn.workers.UvicornWorker \
-  api:app \
-  --bind 0.0.0.0:8000
-```
-
-Recommended additions:
-
-- Run behind Nginx or Caddy with HTTPS.
-- Manage the API with systemd (the built-in scheduler runs inside the API process).
-- Add API key authentication if the service is public.
-- Move from CSV to SQLite or PostgreSQL if write/read concurrency becomes important.
+The API and terminal releases both use the tag `v2.0.0`. The previous API baseline is `5421042`. For rollback, switch the frontend to its previous deployment first and restore the matching API build. Preserve newer observed prices and rerun the freshness check after recovery.
 
 ## License
 

@@ -16,6 +16,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
 
     steps:
       - name: Checkout repository
@@ -27,18 +28,24 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: '3.12'
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          pip install -r requirements.txt pytest
 
       - name: Run scraper
         run: |
           python scraper.py --output necc_egg_prices_daily.csv
 
+      - name: Check the new snapshot before publishing
+        run: |
+          python monitor.py
+          python -m pytest -q
+
       - name: Commit and push changes
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -58,3 +65,7 @@ jobs:
 
           # Push back to GitHub
           git push origin HEAD:main
+
+      - name: Flag failed refresh
+        if: failure()
+        run: echo "::error::Daily NECC refresh failed. Inspect the failed step before retrying."

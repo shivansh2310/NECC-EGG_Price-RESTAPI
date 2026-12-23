@@ -1,7 +1,10 @@
 import argparse
+import os
+import tempfile
 import time
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 import requests
@@ -12,9 +15,9 @@ OUTPUT_FILE = "necc_egg_prices_daily.csv"
 RAW_DIR = Path("raw_html")
 
 DEFAULT_START_DATE = date(2009, 1, 1)
-DEFAULT_END_DATE = date.today()
+DEFAULT_END_DATE = datetime.now(ZoneInfo("Asia/Kolkata")).date()
 REQUEST_DELAY_SECONDS = 1
-DEFAULT_INTERPOLATION_LIMIT_DAYS = 15
+DEFAULT_INTERPOLATION_LIMIT_DAYS = 3
 
 HEADERS = {
     "User-Agent": (
@@ -76,6 +79,13 @@ def read_or_download_month(
 
     print(f"Downloading {year}-{month:02d}")
     html = download_month(year, month, session)
+    soup = BeautifulSoup(html, "html.parser")
+    for key, expected in (("ddlYear", year), ("ddlMonth", month)):
+        choice = soup.select_one(f"select[name={key}] option[selected]")
+        if choice and int(choice["value"]) != expected:
+            raise ValueError(f"Unexpected report date for {year}-{month:02d}")
+    if not soup.find("table", attrs={"border": "1px"}):
+        raise ValueError(f"No report table for {year}-{month:02d}")
     raw_file.write_text(html, encoding="utf-8")
     time.sleep(REQUEST_DELAY_SECONDS)
     return html
@@ -204,81 +214,29 @@ def add_fill_columns(
     df: pd.DataFrame,
     interpolation_limit_days: int = DEFAULT_INTERPOLATION_LIMIT_DAYS,
 ) -> pd.DataFrame:
-    columns = [
-        "date",
-        "year",
-        "month",
-        "day",
-        "market",
-        "category",
-        "price",
-        "price_filled",
-        "fill_method",
-    ]
-
-    if df.empty:
-        return pd.DataFrame(columns=columns)
-
-    df = df.copy()
-    df["date"] = pd.to_datetime(df["date"])
-    df.sort_values(["market", "category", "date"], inplace=True)
-    df["price"] = pd.to_numeric(df["price"], errors="coerce")
-    df["price_filled"] = df["price"]
-    df["fill_method"] = "observed"
-
-    original_missing = df["price"].isna()
-    df.loc[original_missing, "fill_method"] = "missing"
-
-    group_keys = ["market", "category"]
-
-    interpolated = df["price_filled"].copy()
-
-    for _, group in df.groupby(group_keys, sort=False):
-        prices = group["price_filled"]
-        linear_prices = prices.interpolate(method="linear")
+    """Estimate only short, fully bounded gaps in the daily grid."""
+    if not 0 <= interpolation_limit_days <= 3:
+        raise ValueError("Interpolation limit must be between 0 and 3 days")
+    result = df.sort_values(["category", "market", "date"]).copy()
+    result["price"] = pd.to_numeric(result["price"], errors="raise")
+    result["price_filled"] = result.price
+    result["fill_method"] = "observed"
+    for _, group in result.groupby(["category", "market"], sort=False):
+        prices = group.price
         missing = prices.isna()
-        run_ids = missing.ne(missing.shift()).cumsum()
-
-        for _, run in group[missing].groupby(run_ids[missing]):
-            positions = group.index.get_indexer(run.index)
-            start_position = positions[0]
-            end_position = positions[-1]
-            gap_days = len(run)
-            has_previous_price = (
-                start_position > 0
-                and pd.notna(prices.iloc[start_position - 1])
-            )
-            has_next_price = (
-                end_position < len(prices) - 1
-                and pd.notna(prices.iloc[end_position + 1])
-            )
-
-            if (
-                gap_days <= interpolation_limit_days
-                and has_previous_price
-                and has_next_price
-            ):
-                interpolated.loc[run.index] = linear_prices.loc[run.index]
-
-    interpolated_mask = original_missing & interpolated.notna()
-    df.loc[interpolated_mask, "price_filled"] = interpolated[interpolated_mask]
-    df.loc[interpolated_mask, "fill_method"] = "linear_interpolation"
-
-    previous_filled = df.groupby(group_keys)["price_filled"].ffill()
-    previous_mask = original_missing & df["price_filled"].isna() & previous_filled.notna()
-    df.loc[previous_mask, "price_filled"] = previous_filled[previous_mask]
-    df.loc[previous_mask, "fill_method"] = "previous_price"
-
-    next_filled = df.groupby(group_keys)["price_filled"].bfill()
-    next_mask = original_missing & df["price_filled"].isna() & next_filled.notna()
-    df.loc[next_mask, "price_filled"] = next_filled[next_mask]
-    df.loc[next_mask, "fill_method"] = "next_price"
-
-    df.loc[df["price_filled"].isna(), "fill_method"] = "no_source_data"
-    df["date"] = df["date"].dt.date.astype(str)
-    df.sort_values(["date", "category", "market"], inplace=True)
-
-    return df[columns]
+        if not missing.any():
+            continue
+        days = pd.to_datetime(group.date)
+        before = days.where(~missing).ffill()
+        after = days.where(~missing).bfill()
+        gap = (after - before).dt.days - 1
+        short = missing & gap.between(1, interpolation_limit_days)
+        result.loc[group.index[missing], "fill_method"] = "missing"
+        result.loc[group.index[before.isna()], "fill_method"] = "before_first"
+        result.loc[group.index[after.isna()], "fill_method"] = "unreported"
+        result.loc[group.index[short], "fill_method"] = "linear_interpolation"
+        result.loc[group.index[short], "price_filled"] = prices.interpolate(limit_area="inside")[short]
+    return result.sort_values(["date", "category", "market"])
 
 
 def build_daily_dataset(
@@ -287,7 +245,7 @@ def build_daily_dataset(
     raw_dir: Path,
     use_cache: bool,
 ) -> pd.DataFrame:
-    raw_dir.mkdir(exist_ok=True)
+    raw_dir.mkdir(parents=True, exist_ok=True)
     session = requests.Session()
     all_records = []
 
@@ -298,7 +256,7 @@ def build_daily_dataset(
                 month=month,
                 session=session,
                 raw_dir=raw_dir,
-                use_cache=use_cache,
+                use_cache=use_cache and (year, month) < (end_date.year, end_date.month),
             )
             records = parse_daily_records(
                 html=html,
@@ -307,10 +265,12 @@ def build_daily_dataset(
                 start_date=start_date,
                 end_date=end_date,
             )
+            if not any(r["category"] == "NECC" and r["price"] is not None for r in records):
+                raise ValueError("No published NECC prices")
             print(f"  -> {len(records)} daily rows")
             all_records.extend(records)
         except Exception as exc:
-            print(f"FAILED {year}-{month:02d}: {exc}")
+            raise RuntimeError(f"Failed {year}-{month:02d}: {exc}") from exc
 
     columns = ["date", "year", "month", "day", "market", "category", "price"]
     df = pd.DataFrame(all_records, columns=columns)
@@ -366,32 +326,71 @@ def parse_args():
         default=DEFAULT_INTERPOLATION_LIMIT_DAYS,
         help="Maximum consecutive missing days to fill with linear interpolation.",
     )
+    parser.add_argument("--rebuild", action="store_true",
+                        help="Replace the entire output with the requested range.")
     return parser.parse_args()
+
+
+KEY = ["date", "market", "category"]
+
+
+def refresh(output: Path, start: date, end: date, raw_dir: Path, *,
+            rebuild=False, use_cache=True, limit=DEFAULT_INTERPOLATION_LIMIT_DAYS):
+    """Update a snapshot with fresh reports and publish only a validated file."""
+    previous = None
+    fetch_from = start
+    if output.exists() and not rebuild:
+        previous = pd.read_csv(output, usecols=KEY + ["price"])
+        last = parse_date(previous.date.max())
+        if end < last:
+            raise ValueError("Refusing to shorten an existing snapshot")
+        start = parse_date(previous.date.min())
+        # Recheck the last published month and its predecessor for revisions.
+        fetch_from = max(start, (last.replace(day=1) - timedelta(days=1)).replace(day=1))
+        use_cache = False
+
+    fresh = build_daily_dataset(fetch_from, end, raw_dir, use_cache)
+    if fresh.empty or not fresh.price.notna().any():
+        raise ValueError("No prices downloaded")
+    observed = fresh.dropna(subset=["price"])[KEY + ["price"]]
+    if previous is not None:
+        old = previous.dropna(subset=["price"])
+        # A blank cell in a later report must never erase an observed quote.
+        observed = pd.concat([old, observed], ignore_index=True).drop_duplicates(KEY, keep="last")
+        if end > last and observed.date.max() <= last.isoformat():
+            raise ValueError("No newer observations available")
+        recent = old[(old.date >= fetch_from.isoformat()) & (old.category == "NECC")]
+        expected = recent.groupby("date").market.nunique().median()
+        counts = fresh[(fresh.category == "NECC") & fresh.price.notna()].groupby("date").market.nunique()
+        latest = observed.date.max()
+        if counts.get(latest, 0) < expected * 0.7 or counts.get(latest, 0) == 0:
+            raise ValueError("Latest report has unusually low market coverage")
+    if not observed.price.between(0, float("inf"), inclusive="neither").all():
+        raise ValueError("Invalid prices in source")
+    last_date = parse_date(observed.date.max())
+    grid = complete_daily_grid(observed, start, last_date)
+    data = add_fill_columns(grid, limit)
+    if data.duplicated(KEY).any() or data.price.count() != len(observed):
+        raise ValueError("Snapshot failed integrity checks")
+    with tempfile.NamedTemporaryFile(dir=output.parent, suffix=".tmp", delete=False) as tmp:
+        temp = Path(tmp.name)
+    try:
+        data.to_csv(temp, index=False, na_rep="NA")
+        if output.exists():
+            temp.chmod(output.stat().st_mode & 0o777)
+        os.replace(temp, output)
+    finally:
+        temp.unlink(missing_ok=True)
+    print(f"Published {len(data):,} rows through {last_date} with {data.price.count():,} observations")
+    return data
 
 
 def main():
     args = parse_args()
-
     if args.end_date < args.start_date:
         raise ValueError("end date must be on or after start date")
-
-    df = build_daily_dataset(
-        start_date=args.start_date,
-        end_date=args.end_date,
-        raw_dir=args.raw_dir,
-        use_cache=not args.no_cache,
-    )
-    df = add_fill_columns(
-        df,
-        interpolation_limit_days=args.interpolation_limit_days,
-    )
-    df.to_csv(args.output, index=False, na_rep="NA")
-
-    print()
-    print("Finished")
-    print(f"Daily date range: {args.start_date} to {args.end_date}")
-    print(f"Rows: {len(df):,}")
-    print(f"Saved: {args.output}")
+    refresh(Path(args.output), args.start_date, args.end_date, args.raw_dir,
+            rebuild=args.rebuild, use_cache=not args.no_cache, limit=args.interpolation_limit_days)
 
 
 if __name__ == "__main__":

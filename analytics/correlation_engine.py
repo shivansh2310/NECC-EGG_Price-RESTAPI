@@ -10,7 +10,7 @@ def price_matrix(prices: pd.DataFrame) -> pd.DataFrame:
     return (
         prices.pivot_table(index="date", columns="market", values="price", aggfunc="last")
         .sort_index()
-        .ffill(limit=7)
+        .reindex(pd.date_range(prices.date.min(), prices.date.max(), name="date"))
     )
 
 
@@ -28,7 +28,7 @@ def rolling_correlation(
     matrix = price_matrix(prices)
     if market_a not in matrix or market_b not in matrix:
         return pd.DataFrame(columns=["date", "correlation"])
-    returns = matrix[[market_a, market_b]].pct_change(fill_method=None)
+    returns = matrix.pct_change(fill_method=None)
     values = returns[market_a].rolling(window, min_periods=max(5, window // 3)).corr(returns[market_b])
     return values.rename("correlation").reset_index()
 

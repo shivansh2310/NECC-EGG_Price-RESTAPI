@@ -8,13 +8,16 @@ from analytics.correlation_engine import price_matrix
 
 def principal_components(prices: pd.DataFrame, components: int = 5) -> tuple[pd.DataFrame, pd.DataFrame]:
     """PCA of standardized market returns via singular-value decomposition."""
-    returns = price_matrix(prices).pct_change(fill_method=None).dropna(how="all")
-    valid = returns.columns[returns.notna().sum() >= 30]
-    clean = returns[valid].fillna(0)
-    if clean.empty or clean.shape[1] < 2:
+    returns = price_matrix(prices).pct_change(fill_method=None).replace([np.inf, -np.inf], np.nan)
+    # Require broad coverage, then compare all markets on exactly the same dates.
+    # This excludes short-lived series without inventing flat returns for missing quotes.
+    returns = returns.dropna(how="all")
+    eligible = (returns.count() >= max(30, 0.8 * len(returns))) & (returns.std() > 0)
+    clean = returns.loc[:, eligible].dropna()
+    clean = clean.loc[:, clean.std() > 0]
+    if len(clean) < 30 or clean.shape[1] < 2:
         return pd.DataFrame(), pd.DataFrame()
-    standardized = (clean - clean.mean()) / clean.std().replace(0, np.nan)
-    standardized = standardized.fillna(0)
+    standardized = (clean - clean.mean()) / clean.std()
     _, singular, vectors = np.linalg.svd(standardized.to_numpy(), full_matrices=False)
     count = min(components, len(singular), clean.shape[1])
     variance = singular**2 / max(len(standardized) - 1, 1)
@@ -31,6 +34,7 @@ def principal_components(prices: pd.DataFrame, components: int = 5) -> tuple[pd.
         index=clean.columns,
         columns=summary["component"],
     ).reset_index(names="market")
+    summary.attrs["observations"] = len(clean)
     return summary, loadings
 
 
@@ -38,6 +42,8 @@ def cointegration_test(prices: pd.DataFrame, market_a: str, market_b: str) -> di
     """Engle-Granger test for a stable long-run relationship between price levels."""
     from statsmodels.tsa.stattools import coint
 
+    if market_a == market_b:
+        raise ValueError("Choose two different markets.")
     matrix = price_matrix(prices)[[market_a, market_b]].dropna()
     if len(matrix) < 60:
         raise ValueError("At least 60 overlapping observations are required.")
@@ -84,6 +90,9 @@ def volatility_regimes(series: pd.Series, window: int = 30) -> pd.DataFrame:
     if available.empty:
         return pd.DataFrame(columns=["date", "volatility", "regime"])
     low, high = available.quantile([0.33, 0.67])
+    if low == high:
+        return pd.DataFrame({"date": series.index, "volatility": volatility,
+                             "regime": pd.Series("Normal", index=series.index).where(volatility.notna())})
     regime = pd.cut(
         volatility,
         bins=[-np.inf, low, high, np.inf],

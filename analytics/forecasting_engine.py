@@ -22,7 +22,15 @@ def prepare_series(prices: pd.DataFrame, market: str | None = None) -> pd.Series
         return pd.Series(dtype=float)
     series = frame.groupby("date")["price"].mean().sort_index()
     series.index = pd.DatetimeIndex(series.index)
-    return series.asfreq("D").interpolate(limit=7).ffill().dropna().astype(float)
+    series = series.asfreq("D")
+    # A forecast cannot silently bridge a suspension or use future observations.
+    # Retain raw gaps for scoring. Fill training data only, from the past.
+    if pd.isna(series.iloc[-1]):
+        return pd.Series(dtype=float)
+    invalid = series.ffill(limit=3).isna()
+    if invalid.any():
+        series = series.loc[series[invalid].index[-1]:].iloc[1:].loc[lambda s: s.notna().cummax()]
+    return series.astype(float)
 
 
 def _predict(train: pd.Series, horizon: int, model: str) -> np.ndarray:
@@ -56,6 +64,8 @@ def _predict(train: pd.Series, horizon: int, model: str) -> np.ndarray:
 
 
 def error_metrics(actual: np.ndarray, predicted: np.ndarray) -> dict[str, float]:
+    observed = np.isfinite(actual)
+    actual, predicted = actual[observed], predicted[observed]
     error = actual - predicted
     nonzero = actual != 0
     return {
@@ -70,18 +80,25 @@ def forecast_prices(
     horizon: int = 30,
     model: str = "Exponential smoothing",
     test_days: int = 30,
+    folds: int = 1,
 ) -> ForecastResult:
     """Backtest a model, then refit it to produce a future forecast."""
-    minimum = max(test_days + 14, 35)
+    minimum = max(test_days * folds + 14, 35)
     if len(series) < minimum:
         raise ValueError(f"At least {minimum} daily observations are required.")
 
-    train, test = series.iloc[:-test_days], series.iloc[-test_days:]
-    backtest = _predict(train, len(test), model)
+    predictions = []
+    for fold in range(folds, 0, -1):
+        train = series.iloc[:-test_days * fold].ffill(limit=3)
+        predictions.append(_predict(train, test_days, model))
+    test = series.iloc[-test_days * folds:]
+    backtest = np.concatenate(predictions)
+    if test.count() < 2:
+        raise ValueError("Insufficient observed holdout prices.")
     metrics = error_metrics(test.to_numpy(), backtest)
-    future = _predict(series, horizon, model)
+    future = _predict(series.ffill(limit=3), horizon, model)
 
-    residual_std = float(np.std(test.to_numpy() - backtest, ddof=1))
+    residual_std = float(np.nanstd(test.to_numpy() - backtest, ddof=1))
     steps = np.arange(1, horizon + 1)
     uncertainty = 1.96 * residual_std * np.sqrt(steps)
     dates = pd.date_range(series.index[-1] + pd.offsets.Day(1), periods=horizon, freq="D")

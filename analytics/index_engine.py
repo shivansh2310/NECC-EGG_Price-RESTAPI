@@ -3,45 +3,39 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
+from analytics.correlation_engine import price_matrix
 
-def national_index(
-    prices: pd.DataFrame, weights: dict[str, float] | None = None
-) -> pd.DataFrame:
-    """Build an equal- or custom-weighted daily index, rebased to 100."""
-    if prices.empty:
-        return pd.DataFrame(columns=["date", "price", "index", "return", "volatility"])
-    if weights is None:
-        daily = prices.groupby("date", as_index=False)["price"].mean()
-    else:
-        weighted = prices.assign(weight=prices["market"].map(weights)).dropna(subset=["weight"])
-        if weighted.empty:
-            return pd.DataFrame(columns=["date", "price", "index", "return", "volatility"])
-        weighted["weighted_price"] = weighted["price"] * weighted["weight"]
-        totals = weighted.groupby("date", as_index=False).agg(
-            weighted_price=("weighted_price", "sum"), weight=("weight", "sum")
-        )
-        totals["price"] = totals["weighted_price"] / totals["weight"]
-        daily = totals[["date", "price"]]
-    daily = daily.sort_values("date")
-    first = daily["price"].dropna().iloc[0]
-    daily["index"] = daily["price"] / first * 100
-    daily["return"] = daily["price"].pct_change()
-    daily["volatility"] = daily["return"].rolling(30, min_periods=7).std() * np.sqrt(365)
-    return daily
+
+def national_index(prices: pd.DataFrame, weights: dict[str, float] | None = None) -> pd.DataFrame:
+    """Chain daily changes on common markets. Report the day's available-market mean separately."""
+    matrix = price_matrix(prices)
+    columns = ["date", "price", "index", "return", "volatility", "coverage"]
+    if weights is not None:
+        matrix = matrix.filter(items=[m for m in matrix if weights.get(m, 0) > 0])
+    if matrix.empty:
+        return pd.DataFrame(columns=columns)
+    weight = pd.Series(1.0, index=matrix.columns) if weights is None else pd.Series(weights).reindex(matrix.columns)
+    weighted = matrix.mul(weight)
+    mean = weighted.sum(axis=1) / matrix.notna().mul(weight).sum(axis=1).replace(0, np.nan)
+    prior = weighted.shift()
+    common = weighted.notna() & prior.notna()
+    change = weighted.where(common).sum(axis=1) / prior.where(common).sum(axis=1).replace(0, np.nan) - 1
+    # No overlapping quotes means no measurable return for that date.
+    level = (1 + change.fillna(0)).cumprod().mul(100).where(mean.notna())
+    return pd.DataFrame({
+        "price": mean, "index": level, "return": change,
+        "volatility": change.rolling(30, min_periods=7).std() * np.sqrt(365),
+        "coverage": matrix.count(axis=1),
+    }).reset_index()
 
 
 def latest_market_snapshot(prices: pd.DataFrame) -> pd.DataFrame:
-    """Return each market's latest price with 1, 7 and 30-day changes."""
-    if prices.empty:
+    """Only markets quoting on the as-of day, with exact calendar comparisons."""
+    pivot = price_matrix(prices)
+    if pivot.empty:
         return pd.DataFrame(columns=["market", "price", "1D", "7D", "30D"])
-    pivot = prices.pivot_table(index="date", columns="market", values="price", aggfunc="last").sort_index()
-    output = []
-    for market in pivot.columns:
-        series = pivot[market].dropna()
-        if series.empty:
-            continue
-        row = {"market": market, "price": series.iloc[-1]}
-        for days, label in ((1, "1D"), (7, "7D"), (30, "30D")):
-            row[label] = series.pct_change(days).iloc[-1] * 100 if len(series) > days else np.nan
-        output.append(row)
-    return pd.DataFrame(output).sort_values("1D", ascending=False, na_position="last")
+    latest = pivot.iloc[-1].dropna()
+    result = latest.to_frame("price")
+    for days in (1, 7, 30):
+        result[f"{days}D"] = (latest / pivot.iloc[-1-days] - 1) * 100 if len(pivot) > days else np.nan
+    return result.reset_index().sort_values("1D", ascending=False, na_position="last")
