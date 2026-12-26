@@ -1,4 +1,5 @@
 import argparse
+import logging
 import os
 import tempfile
 import time
@@ -17,7 +18,9 @@ RAW_DIR = Path("raw_html")
 DEFAULT_START_DATE = date(2009, 1, 1)
 DEFAULT_END_DATE = datetime.now(ZoneInfo("Asia/Kolkata")).date()
 REQUEST_DELAY_SECONDS = 1
+REPORT_ATTEMPTS = 3
 DEFAULT_INTERPOLATION_LIMIT_DAYS = 3
+logger = logging.getLogger(__name__)
 
 HEADERS = {
     "User-Agent": (
@@ -64,31 +67,8 @@ def download_month(year: int, month: int, session: requests.Session) -> str:
     return response.text
 
 
-def read_or_download_month(
-    year: int,
-    month: int,
-    session: requests.Session,
-    raw_dir: Path,
-    use_cache: bool,
-) -> str:
-    raw_file = raw_dir / f"egg_{year}_{month:02d}.html"
-
-    if use_cache and raw_file.exists():
-        print(f"Reading cached {year}-{month:02d}")
-        return raw_file.read_text(encoding="utf-8")
-
-    print(f"Downloading {year}-{month:02d}")
-    html = download_month(year, month, session)
-    soup = BeautifulSoup(html, "html.parser")
-    for key, expected in (("ddlYear", year), ("ddlMonth", month)):
-        choice = soup.select_one(f"select[name={key}] option[selected]")
-        if choice and int(choice["value"]) != expected:
-            raise ValueError(f"Unexpected report date for {year}-{month:02d}")
-    if not soup.find("table", attrs={"border": "1px"}):
-        raise ValueError(f"No report table for {year}-{month:02d}")
-    raw_file.write_text(html, encoding="utf-8")
-    time.sleep(REQUEST_DELAY_SECONDS)
-    return html
+class InvalidReport(ValueError):
+    """The response was received but does not contain the requested prices."""
 
 
 def clean_price(value: str):
@@ -111,11 +91,17 @@ def parse_daily_records(
     end_date: date,
 ):
     soup = BeautifulSoup(html, "html.parser")
-    table = soup.find("table", attrs={"border": "1px"})
+    for key, expected in (("ddlYear", year), ("ddlMonth", month)):
+        choice = soup.select_one(f"select[name={key}] option[selected]")
+        if choice and choice.get("value", "").lstrip("0") != str(expected):
+            raise InvalidReport(f"Unexpected report date for {year}-{month:02d}")
 
+    # Identify the price sheet by its heading, independent of table styling.
+    heading = soup.find(string=lambda s: s and "NECC SUGGESTED EGG PRICES" in s.upper()
+                        and s.find_parent("table") is not None)
+    table = heading.find_parent("table") if heading else None
     if table is None:
-        print(f"Table not found for {year}-{month:02d}")
-        return []
+        raise InvalidReport(f"No report table for {year}-{month:02d}")
 
     current_section = None
     records = []
@@ -167,7 +153,35 @@ def parse_daily_records(
                 }
             )
 
+    if not any(r["category"] == "NECC" and r["price"] is not None for r in records):
+        raise InvalidReport("No published NECC prices")
     return records
+
+
+def read_month_records(year, month, session, raw_dir, use_cache, start_date, end_date):
+    """Retry transport failures and HTML error pages, including HTTP 200 responses."""
+    raw_file = raw_dir / f"egg_{year}_{month:02d}.html"
+    if use_cache and raw_file.exists():
+        try:
+            return parse_daily_records(raw_file.read_text(encoding="utf-8"), year, month, start_date, end_date)
+        except InvalidReport as exc:
+            logger.warning("Ignoring invalid cache %s: %s", raw_file, exc)
+
+    for attempt in range(1, REPORT_ATTEMPTS + 1):
+        try:
+            print(f"Downloading {year}-{month:02d} (attempt {attempt}/{REPORT_ATTEMPTS})")
+            html = download_month(year, month, session)
+            records = parse_daily_records(html, year, month, start_date, end_date)
+        except (requests.RequestException, InvalidReport) as exc:
+            if attempt == REPORT_ATTEMPTS:
+                raise
+            delay = 2 ** attempt
+            logger.warning("NECC %d-%02d: %s. Retrying in %ds", year, month, exc, delay)
+            time.sleep(delay)
+        else:
+            raw_file.write_text(html, encoding="utf-8")
+            time.sleep(REQUEST_DELAY_SECONDS)
+            return records
 
 
 def complete_daily_grid(
@@ -244,6 +258,7 @@ def build_daily_dataset(
     end_date: date,
     raw_dir: Path,
     use_cache: bool,
+    recheck_month: tuple[int, int] | None = None,
 ) -> pd.DataFrame:
     raw_dir.mkdir(parents=True, exist_ok=True)
     session = requests.Session()
@@ -251,39 +266,31 @@ def build_daily_dataset(
 
     for year, month in iter_months(start_date, end_date):
         try:
-            html = read_or_download_month(
+            records = read_month_records(
                 year=year,
                 month=month,
                 session=session,
                 raw_dir=raw_dir,
                 use_cache=use_cache and (year, month) < (end_date.year, end_date.month),
-            )
-            records = parse_daily_records(
-                html=html,
-                year=year,
-                month=month,
                 start_date=start_date,
                 end_date=end_date,
             )
-            if not any(r["category"] == "NECC" and r["price"] is not None for r in records):
-                raise ValueError("No published NECC prices")
-            print(f"  -> {len(records)} daily rows")
-            all_records.extend(records)
-        except Exception as exc:
+        except (requests.RequestException, InvalidReport) as exc:
+            if (year, month) == recheck_month:
+                logger.warning("Keeping stored prices for %d-%02d after failed revision check: %s",
+                               year, month, exc)
+                continue
             raise RuntimeError(f"Failed {year}-{month:02d}: {exc}") from exc
+        print(f"  -> {len(records)} daily rows")
+        all_records.extend(records)
 
     columns = ["date", "year", "month", "day", "market", "category", "price"]
     df = pd.DataFrame(all_records, columns=columns)
 
     if not df.empty:
-        df.drop_duplicates(
-            subset=["date", "market", "category"],
-            keep="last",
-            inplace=True,
-        )
-        df.sort_values(["date", "category", "market"], inplace=True)
+        df = df.drop_duplicates(subset=KEY, keep="last")
         df = complete_daily_grid(df, start_date, end_date)
-        df.sort_values(["date", "category", "market"], inplace=True)
+        df = df.sort_values(["date", "category", "market"])
 
     return df
 
@@ -337,7 +344,8 @@ KEY = ["date", "market", "category"]
 def refresh(output: Path, start: date, end: date, raw_dir: Path, *,
             rebuild=False, use_cache=True, limit=DEFAULT_INTERPOLATION_LIMIT_DAYS):
     """Update a snapshot with fresh reports and publish only a validated file."""
-    previous = None
+    old = None
+    recheck_month = None
     fetch_from = start
     if output.exists() and not rebuild:
         previous = pd.read_csv(output, usecols=KEY + ["price"])
@@ -347,19 +355,23 @@ def refresh(output: Path, start: date, end: date, raw_dir: Path, *,
         start = parse_date(previous.date.min())
         # Recheck the last published month and its predecessor for revisions.
         fetch_from = max(start, (last.replace(day=1) - timedelta(days=1)).replace(day=1))
+        old = previous.dropna(subset=["price"])
+        # Only a previously observed, closed month is optional. Always fetch
+        # the last snapshot month and every subsequent month, even after a gap.
+        recent = old[(old.date >= fetch_from.isoformat()) & (old.category == "NECC")]
+        if (recent.date < last.replace(day=1).isoformat()).any():
+            recheck_month = (fetch_from.year, fetch_from.month)
         use_cache = False
 
-    fresh = build_daily_dataset(fetch_from, end, raw_dir, use_cache)
+    fresh = build_daily_dataset(fetch_from, end, raw_dir, use_cache, recheck_month)
     if fresh.empty or not fresh.price.notna().any():
         raise ValueError("No prices downloaded")
     observed = fresh.dropna(subset=["price"])[KEY + ["price"]]
-    if previous is not None:
-        old = previous.dropna(subset=["price"])
+    if old is not None:
         # A blank cell in a later report must never erase an observed quote.
         observed = pd.concat([old, observed], ignore_index=True).drop_duplicates(KEY, keep="last")
         if end > last and observed.date.max() <= last.isoformat():
             raise ValueError("No newer observations available")
-        recent = old[(old.date >= fetch_from.isoformat()) & (old.category == "NECC")]
         expected = recent.groupby("date").market.nunique().median()
         counts = fresh[(fresh.category == "NECC") & fresh.price.notna()].groupby("date").market.nunique()
         latest = observed.date.max()

@@ -70,6 +70,10 @@ The API runs the scraper automatically on startup if the CSV is missing. You can
 
 An existing CSV is refreshed incrementally. The last published month and its predecessor are rechecked along with newer reports. New observations supersede earlier quotes while blanks cannot erase existing prices. Use a separate output path to test a different range. Use `--rebuild` only to deliberately replace the complete snapshot.
 
+The scraper tries each download up to three times, including when NECC returns an HTML page without a usable report. If the preceding month's revision check still fails, the scraper logs a warning and keeps that month's stored observations. The last published month and all newer months remain required. A full rebuild requires every requested month.
+
+A market can miss the latest report. Its price stays blank and it is excluded from current forecasts. The workflow checks overall coverage and tests the forecast behavior with fixed sample data so a single missing market does not block publication.
+
 ```bash
 .venv/bin/python scraper.py --output necc_egg_prices_daily.csv
 ```

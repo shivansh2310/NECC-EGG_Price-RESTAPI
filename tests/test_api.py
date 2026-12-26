@@ -2,6 +2,7 @@ import json
 from datetime import date
 from types import SimpleNamespace
 
+import pandas as pd
 import pytest
 from fastapi import HTTPException
 from starlette.requests import Request
@@ -39,14 +40,33 @@ def test_filter_keeps_index_base_and_serializes_missing_values(request_data):
     assert all(x is None for row in recent["matrix"] for x in row)
 
 
-def test_market_lists_and_forecast(request_data):
-    r = request_data
-    markets = api.get_markets(r, category="NECC", active_only=True)["markets"]
-    assert "Bhopal" not in markets
-    forecast = json.loads(api.analytics_forecast(request=r, market="Namakkal", horizon=7).body)
+def test_active_markets_match_published_necc_quotes(request_data):
+    df = request_data.app.state.data.df
+    current = df[(df.date == df.date.max()) & (df.category == "NECC") & df.price.notna()]
+    markets = api.get_markets(request_data, category="NECC", active_only=True)["markets"]
+    assert markets == sorted(current.market.unique())
+    assert markets
+
+
+def test_forecasts_require_a_current_necc_quote():
+    # Publication must work even when a normally active market misses a day.
+    dates = pd.date_range("2026-01-01", periods=42)
+    quotes = pd.DataFrame({"date": dates, "price": range(600, 642)})
+    df = pd.concat([
+        quotes.assign(market="Ajmer", category="NECC"),
+        quotes.assign(market="Namakkal", category="NECC", price=quotes.price.where(dates != dates[-1])),
+        quotes.assign(market="Bhopal", category="PREVAILING"),
+    ], ignore_index=True)
+    data = api.Dataset(df.assign(price_filled=df.price))
+    r = Request({"type": "http", "app": SimpleNamespace(state=SimpleNamespace(data=data))})
+    assert api.get_markets(r, category="NECC", active_only=True)["markets"] == ["Ajmer"]
+    forecast = json.loads(api.analytics_forecast(request=r, market="Ajmer", horizon=7).body)
     assert len(forecast["forecast"]) == 7
-    with pytest.raises(HTTPException):
-        api.analytics_forecast(request=r, market="Bhopal")
+    assert forecast["forecast"][0]["date"] == "2026-02-12"
+    for market in ("Namakkal", "Bhopal"):
+        with pytest.raises(HTTPException) as error:
+            api.analytics_forecast(request=r, market=market)
+        assert error.value.status_code == 404
 
 
 def test_refresh_errors_do_not_report_success(monkeypatch, request_data):
